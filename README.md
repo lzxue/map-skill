@@ -5,3 +5,4 @@
 ## 技能
 
 - [`map-poster`](skills/map-poster/) — 用 OpenStreetMap 矢量瓦片生成城市路网装饰海报，支持多种画幅、配色与批量出图。
+- [`terrain-relief-map`](skills/terrain-relief-map/) — 用 DEM 高程数据生成山体晕渲与高程上色的地形图，支持国家、省份与 3D 立体地形块。**SkillPay 付费技能**，仓库内只提供购买与安装入口。
