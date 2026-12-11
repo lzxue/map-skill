@@ -18,22 +18,6 @@
 | <img src="https://mdn.alipayobjects.com/afts/file/hpwYTqCMbGcAAAAAVNAAAAgAetugAQFr/original" width="360" alt="五角星 · 敦煌"><br>07 五角星 · 敦煌 | <img src="https://mdn.alipayobjects.com/afts/file/gzh7RIv6lrUAAAAAXGAAAAgAetugAQFr/original" width="360" alt="花瓣形 · 藕荷"><br>08 花瓣形 · 藕荷 |
 | <img src="https://mdn.alipayobjects.com/afts/file/MK-8SJ6Y-fsAAAAAaeAAAAgAetugAQFr/original" width="360" alt="拱门形 · 朱漆"><br>09 拱门形 · 朱漆 | <img src="https://mdn.alipayobjects.com/afts/file/-pJ7R48oS0YAAAAAVPAAAAgAetugAQFr/original" width="360" alt="菱形 · 墨韵"><br>10 菱形 · 墨韵 |
 
-### 原图直链
-
-```text
-01 圆形 · 丹砂      https://mdn.alipayobjects.com/afts/file/uJ67SY8LWIYAAAAAbOAAAAgAetugAQFr/original
-02 心形 · 胭脂      https://mdn.alipayobjects.com/afts/file/9LX1Tbgt4zcAAAAAX7AAAAgAetugAQFr/original
-03 正方形 · 青绿    https://mdn.alipayobjects.com/afts/file/n_VcTqMj8ksAAAAAb0AAAAgAetugAQFr/original
-04 圆角方形 · 松花  https://mdn.alipayobjects.com/afts/file/wkDNRoBbyhgAAAAAa0AAAAgAetugAQFr/original
-05 六边形 · 霁蓝    https://mdn.alipayobjects.com/afts/file/U83dSpOACXMAAAAAX3AAAAgAetugAQFr/original
-06 八边形 · 青花    https://mdn.alipayobjects.com/afts/file/FbupR4osuJwAAAAAZXAAAAgAetugAQFr/original
-07 五角星 · 敦煌    https://mdn.alipayobjects.com/afts/file/hpwYTqCMbGcAAAAAVNAAAAgAetugAQFr/original
-08 花瓣形 · 藕荷    https://mdn.alipayobjects.com/afts/file/gzh7RIv6lrUAAAAAXGAAAAgAetugAQFr/original
-09 拱门形 · 朱漆    https://mdn.alipayobjects.com/afts/file/MK-8SJ6Y-fsAAAAAaeAAAAgAetugAQFr/original
-10 菱形 · 墨韵      https://mdn.alipayobjects.com/afts/file/-pJ7R48oS0YAAAAAVPAAAAgAetugAQFr/original
-总览               https://mdn.alipayobjects.com/afts/file/5iBSRYhFr7cAAAAAV1AAAAgAetugAQFr/original
-```
-
 ### 说明
 
 - 示例由 map-poster 的街区 blocks 渲染结果做形状蒙版裁切和统一版式，不是生成式生图；形状外的街区会被裁掉，属于艺术处理，不代表完整地图范围。
