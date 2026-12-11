@@ -1,0 +1,77 @@
+skills/map-poster/.gitignore
+  s_596cf22526e377::t_1fa7c4e1634045 1-3
+skills/map-poster/assets/cities.json
+  s_17898d944833f4::t_1901c80f4f96dc 1-6203
+skills/map-poster/references/layers.md
+  s_abd6c0543153d2::t_ff7f7f34ed637d 1-279
+skills/map-poster/references/layout.md
+  s_0a872233d47ba1::t_6c72dcec1cfb3e 1-219
+skills/map-poster/references/series-production.md
+  s_0a872233d47ba1::t_c5567ef9dc62a8 1-411
+skills/map-poster/scripts/build_cities.py
+  s_17898d944833f4::t_52f787175dabb4 1-282
+skills/map-poster/scripts/draw.py
+  s_59913ce188f082::t_2436762787a0cd 1-786
+skills/map-poster/scripts/fonts.py
+  s_17898d944833f4::t_aa20344499d630 1-91
+skills/map-poster/scripts/geo.py
+  s_0a872233d47ba1::t_b82d7d217db927 1-327
+skills/map-poster/scripts/mvt.py
+  s_9bdc4cdaa35cec::t_4145441669b2df 1-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "de0e4cebcd4c73fe5e850b45e198c00d2eb0efed",
+  "prompts": {},
+  "sessions": {
+    "s_0a872233d47ba1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a245ff-5ac8-72a1-a79b-0547a94f28b0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_17898d944833f4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d0a4-7803-75b2-9b06-f08f220b7281",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_596cf22526e377": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "507baa83-a7e3-4a6b-b8af-1e1aac2cc10f",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_59913ce188f082": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24671-5722-7552-8e09-97d2b32a50b6",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_9bdc4cdaa35cec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cf39-75a8-71c3-a376-c9ae3005fa97",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_abd6c0543153d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a246ab-070c-7150-b26c-9fa3a8ce1b10",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    }
+  }
+}
