@@ -1,0 +1,14 @@
+README.md
+  h_6eb4e3b2bcbca1 3,5,7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1128c4aabbd1f07b437ef4e7f37958092737cff0",
+  "prompts": {},
+  "humans": {
+    "h_6eb4e3b2bcbca1": {
+      "author": "lzxue <120635640@qq.com>"
+    }
+  }
+}
