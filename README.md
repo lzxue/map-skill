@@ -2,18 +2,7 @@
 
 面向 AI Agent 的地图制图技能集合。每个技能是一个自包含目录，内含 `SKILL.md`（触发条件与完整用法）、可执行脚本和必要数据，放在 [`skills/`](skills/) 下。
 
-当前仓库提供 [`map-poster`](skills/map-poster/)，其余技能会在后续版本陆续补充。
-
-## 技能一览
-
-| 技能 | 状态 | 能做什么 | 数据与网络 |
-| --- | --- | --- | --- |
-| [`map-poster`](skills/map-poster/) | 仓库已提供 | 城市路网装饰海报：路网速写 / 街区精细两种画法，11 套 Mapiful 配色 + 12 套彩色街区，A4/方形/手机壁纸/4K 多画幅，批量系列出图 | OpenStreetMap 矢量瓦片，联网、免 key |
-| `admin-division-map` | 后续补充 | 中国省/地级/县级与世界国家、一级行政区专题图；分级设色、图例、注记 | 数据随技能附带，离线可用 |
-| `satellite-clouds` | 后续补充 | 葵花/风云四号 B/GEOS 红外云图；单帧、延时视频、地球圆盘 | 卫星数据联网、免 key |
-| `terrain-relief-map` | 付费技能 | DEM 真实光影地形图；任意经纬度、省市、大洲、全球 | 通过 SkillPay 购买安装 |
-
-> `terrain-relief-map` 不对外开源，仓库内只提供购买与安装入口，不含源码、数据和运行环境。
+本仓库当前提供 [`map-poster`](skills/map-poster/) 城市地图海报技能。
 
 ## map-poster：城市地图海报
 
@@ -63,4 +52,4 @@ python3 scripts/setup_env.py --run poster.py --city 上海 --theme mp_nautical
 
 - 地图数据 © OpenStreetMap contributors，遵循 [ODbL](https://www.openstreetmap.org/copyright)；渲染结果为程序化生成，非官方地图。
 - 正式出版或对外发行前，请按当地测绘与地图审核要求自行核校。
-- 各技能代码与数据的许可随对应技能说明提供。
+- 代码与数据的许可随该技能说明提供。
