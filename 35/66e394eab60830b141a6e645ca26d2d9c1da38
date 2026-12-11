@@ -1,0 +1,18 @@
+README.md
+  h_6eb4e3b2bcbca1 8
+skills/terrain-relief-map/README.md
+  h_6eb4e3b2bcbca1 1-48
+skills/terrain-relief-map/SKILL.md
+  h_6eb4e3b2bcbca1 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3566e394eab60830b141a6e645ca26d2d9c1da38",
+  "prompts": {},
+  "humans": {
+    "h_6eb4e3b2bcbca1": {
+      "author": "lzxue <120635640@qq.com>"
+    }
+  }
+}
