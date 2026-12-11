@@ -1,0 +1,4 @@
+# Runtime baseline tested on macOS CPython 3.13; Windows/Linux execution not yet tested.
+# Pillow is used directly by make_series_sheets.py; matplotlib installs it transitively.
+numpy==2.2.6
+matplotlib==3.10.6

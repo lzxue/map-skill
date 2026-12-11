@@ -1,0 +1,6203 @@
+[
+{
+"name": "梅州市",
+"en": "",
+"short": "梅州",
+"lng": 116.07835,
+"lat": 24.202066,
+"country": "中国",
+"admin": "",
+"alias": [
+"梅州",
+"梅州市"
+],
+"source": "centroid"
+},
+{
+"name": "鄂州市",
+"en": "",
+"short": "鄂州",
+"lng": 114.754521,
+"lat": 30.327872,
+"country": "中国",
+"admin": "",
+"alias": [
+"鄂州",
+"鄂州市"
+],
+"source": "centroid"
+},
+{
+"name": "吕梁市",
+"en": "",
+"short": "吕梁",
+"lng": 111.264943,
+"lat": 37.678952,
+"country": "中国",
+"admin": "",
+"alias": [
+"吕梁",
+"吕梁市"
+],
+"source": "centroid"
+},
+{
+"name": "舟山市",
+"en": "",
+"short": "舟山",
+"lng": 122.141988,
+"lat": 30.059417,
+"country": "中国",
+"admin": "",
+"alias": [
+"舟山",
+"舟山市"
+],
+"source": "centroid"
+},
+{
+"name": "朝阳市",
+"en": "",
+"short": "朝阳",
+"lng": 120.013959,
+"lat": 41.511047,
+"country": "中国",
+"admin": "",
+"alias": [
+"朝阳",
+"朝阳市"
+],
+"source": "centroid"
+},
+{
+"name": "广安市",
+"en": "",
+"short": "广安",
+"lng": 106.662534,
+"lat": 30.42567,
+"country": "中国",
+"admin": "",
+"alias": [
+"广安",
+"广安市"
+],
+"source": "centroid"
+},
+{
+"name": "濮阳市",
+"en": "",
+"short": "濮阳",
+"lng": 115.28114,
+"lat": 35.808125,
+"country": "中国",
+"admin": "",
+"alias": [
+"濮阳",
+"濮阳市"
+],
+"source": "centroid"
+},
+{
+"name": "宣城市",
+"en": "",
+"short": "宣城",
+"lng": 118.854275,
+"lat": 30.687444,
+"country": "中国",
+"admin": "",
+"alias": [
+"宣城",
+"宣城市"
+],
+"source": "centroid"
+},
+{
+"name": "六盘水市",
+"en": "",
+"short": "六盘水",
+"lng": 104.893506,
+"lat": 26.129483,
+"country": "中国",
+"admin": "",
+"alias": [
+"六盘水",
+"六盘水市"
+],
+"source": "centroid"
+},
+{
+"name": "深圳市",
+"en": "Shenzhen",
+"short": "深圳",
+"lng": 114.0579,
+"lat": 22.5431,
+"country": "中国",
+"admin": "",
+"alias": [
+"Shenzhen",
+"深圳",
+"深圳市"
+],
+"source": "manual"
+},
+{
+"name": "三明市",
+"en": "",
+"short": "三明",
+"lng": 117.396094,
+"lat": 26.299091,
+"country": "中国",
+"admin": "",
+"alias": [
+"三明",
+"三明市"
+],
+"source": "centroid"
+},
+{
+"name": "景德镇市",
+"en": "",
+"short": "景德镇",
+"lng": 117.269957,
+"lat": 29.306653,
+"country": "中国",
+"admin": "",
+"alias": [
+"景德镇",
+"景德镇市"
+],
+"source": "centroid"
+},
+{
+"name": "楚雄彝族自治州",
+"en": "",
+"short": "楚雄彝族自治州",
+"lng": 101.568134,
+"lat": 25.352261,
+"country": "中国",
+"admin": "",
+"alias": [
+"楚雄彝族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "大连市",
+"en": "Dalian",
+"short": "大连",
+"lng": 121.6147,
+"lat": 38.914,
+"country": "中国",
+"admin": "",
+"alias": [
+"Dalian",
+"大连",
+"大连市"
+],
+"source": "manual"
+},
+{
+"name": "攀枝花市",
+"en": "",
+"short": "攀枝花",
+"lng": 101.731045,
+"lat": 26.806617,
+"country": "中国",
+"admin": "",
+"alias": [
+"攀枝花",
+"攀枝花市"
+],
+"source": "centroid"
+},
+{
+"name": "贺州市",
+"en": "",
+"short": "贺州",
+"lng": 111.360429,
+"lat": 24.358016,
+"country": "中国",
+"admin": "",
+"alias": [
+"贺州",
+"贺州市"
+],
+"source": "centroid"
+},
+{
+"name": "西安市",
+"en": "Xi'an",
+"short": "西安",
+"lng": 108.9398,
+"lat": 34.3416,
+"country": "中国",
+"admin": "",
+"alias": [
+"Xi'an",
+"西安",
+"西安市"
+],
+"source": "manual"
+},
+{
+"name": "淮北市",
+"en": "",
+"short": "淮北",
+"lng": 116.738461,
+"lat": 33.720084,
+"country": "中国",
+"admin": "",
+"alias": [
+"淮北",
+"淮北市"
+],
+"source": "centroid"
+},
+{
+"name": "邵阳市",
+"en": "",
+"short": "邵阳",
+"lng": 110.874032,
+"lat": 26.912807,
+"country": "中国",
+"admin": "",
+"alias": [
+"邵阳",
+"邵阳市"
+],
+"source": "centroid"
+},
+{
+"name": "石家庄市",
+"en": "Shijiazhuang",
+"short": "石家庄",
+"lng": 114.5149,
+"lat": 38.0428,
+"country": "中国",
+"admin": "",
+"alias": [
+"Shijiazhuang",
+"石家庄",
+"石家庄市"
+],
+"source": "manual"
+},
+{
+"name": "汕尾市",
+"en": "",
+"short": "汕尾",
+"lng": 115.532768,
+"lat": 23.013893,
+"country": "中国",
+"admin": "",
+"alias": [
+"汕尾",
+"汕尾市"
+],
+"source": "centroid"
+},
+{
+"name": "荆门市",
+"en": "",
+"short": "荆门",
+"lng": 112.608201,
+"lat": 31.069039,
+"country": "中国",
+"admin": "",
+"alias": [
+"荆门",
+"荆门市"
+],
+"source": "centroid"
+},
+{
+"name": "衢州市",
+"en": "",
+"short": "衢州",
+"lng": 118.674711,
+"lat": 28.93505,
+"country": "中国",
+"admin": "",
+"alias": [
+"衢州",
+"衢州市"
+],
+"source": "centroid"
+},
+{
+"name": "迪庆藏族自治州",
+"en": "",
+"short": "迪庆藏族自治州",
+"lng": 99.440799,
+"lat": 27.957408,
+"country": "中国",
+"admin": "",
+"alias": [
+"迪庆藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "宜宾市",
+"en": "",
+"short": "宜宾",
+"lng": 104.635342,
+"lat": 28.572734,
+"country": "中国",
+"admin": "",
+"alias": [
+"宜宾",
+"宜宾市"
+],
+"source": "centroid"
+},
+{
+"name": "葫芦岛市",
+"en": "",
+"short": "葫芦岛",
+"lng": 120.196791,
+"lat": 40.623873,
+"country": "中国",
+"admin": "",
+"alias": [
+"葫芦岛",
+"葫芦岛市"
+],
+"source": "centroid"
+},
+{
+"name": "济南市",
+"en": "Jinan",
+"short": "济南",
+"lng": 117.1205,
+"lat": 36.651,
+"country": "中国",
+"admin": "",
+"alias": [
+"Jinan",
+"济南",
+"济南市"
+],
+"source": "manual"
+},
+{
+"name": "贵阳市",
+"en": "Guiyang",
+"short": "贵阳",
+"lng": 106.6302,
+"lat": 26.6477,
+"country": "中国",
+"admin": "",
+"alias": [
+"Guiyang",
+"贵阳",
+"贵阳市"
+],
+"source": "manual"
+},
+{
+"name": "珠海市",
+"en": "Zhuhai",
+"short": "珠海",
+"lng": 113.5767,
+"lat": 22.2707,
+"country": "中国",
+"admin": "",
+"alias": [
+"Zhuhai",
+"珠海",
+"珠海市"
+],
+"source": "manual"
+},
+{
+"name": "长春市",
+"en": "Changchun",
+"short": "长春",
+"lng": 125.3235,
+"lat": 43.8171,
+"country": "中国",
+"admin": "",
+"alias": [
+"Changchun",
+"长春",
+"长春市"
+],
+"source": "manual"
+},
+{
+"name": "延边朝鲜族自治州",
+"en": "",
+"short": "延边朝鲜族自治州",
+"lng": 129.125987,
+"lat": 43.141293,
+"country": "中国",
+"admin": "",
+"alias": [
+"延边朝鲜族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "萍乡市",
+"en": "",
+"short": "萍乡",
+"lng": 113.902691,
+"lat": 27.51272,
+"country": "中国",
+"admin": "",
+"alias": [
+"萍乡",
+"萍乡市"
+],
+"source": "centroid"
+},
+{
+"name": "庆阳市",
+"en": "",
+"short": "庆阳",
+"lng": 107.58798,
+"lat": 36.164537,
+"country": "中国",
+"admin": "",
+"alias": [
+"庆阳",
+"庆阳市"
+],
+"source": "centroid"
+},
+{
+"name": "泉州市",
+"en": "Quanzhou",
+"short": "泉州",
+"lng": 118.6757,
+"lat": 24.8741,
+"country": "中国",
+"admin": "",
+"alias": [
+"Quanzhou",
+"泉州",
+"泉州市"
+],
+"source": "manual"
+},
+{
+"name": "自贡市",
+"en": "",
+"short": "自贡",
+"lng": 104.682833,
+"lat": 29.286658,
+"country": "中国",
+"admin": "",
+"alias": [
+"自贡",
+"自贡市"
+],
+"source": "centroid"
+},
+{
+"name": "临沂市",
+"en": "",
+"short": "临沂",
+"lng": 118.279486,
+"lat": 35.310827,
+"country": "中国",
+"admin": "",
+"alias": [
+"临沂",
+"临沂市"
+],
+"source": "centroid"
+},
+{
+"name": "百色市",
+"en": "",
+"short": "百色",
+"lng": 106.287619,
+"lat": 23.985622,
+"country": "中国",
+"admin": "",
+"alias": [
+"百色",
+"百色市"
+],
+"source": "centroid"
+},
+{
+"name": "鞍山市",
+"en": "",
+"short": "鞍山",
+"lng": 123.012015,
+"lat": 40.71413,
+"country": "中国",
+"admin": "",
+"alias": [
+"鞍山",
+"鞍山市"
+],
+"source": "centroid"
+},
+{
+"name": "铜陵市",
+"en": "",
+"short": "铜陵",
+"lng": 117.561994,
+"lat": 30.890022,
+"country": "中国",
+"admin": "",
+"alias": [
+"铜陵",
+"铜陵市"
+],
+"source": "centroid"
+},
+{
+"name": "唐山市",
+"en": "",
+"short": "唐山",
+"lng": 118.333475,
+"lat": 39.73059,
+"country": "中国",
+"admin": "",
+"alias": [
+"唐山",
+"唐山市"
+],
+"source": "centroid"
+},
+{
+"name": "岳阳市",
+"en": "",
+"short": "岳阳",
+"lng": 113.254866,
+"lat": 29.064699,
+"country": "中国",
+"admin": "",
+"alias": [
+"岳阳",
+"岳阳市"
+],
+"source": "centroid"
+},
+{
+"name": "河源市",
+"en": "",
+"short": "河源",
+"lng": 114.957844,
+"lat": 24.043038,
+"country": "中国",
+"admin": "",
+"alias": [
+"河源",
+"河源市"
+],
+"source": "centroid"
+},
+{
+"name": "孝感市",
+"en": "",
+"short": "孝感",
+"lng": 113.878644,
+"lat": 31.117867,
+"country": "中国",
+"admin": "",
+"alias": [
+"孝感",
+"孝感市"
+],
+"source": "centroid"
+},
+{
+"name": "金华市",
+"en": "",
+"short": "金华",
+"lng": 119.952323,
+"lat": 29.118249,
+"country": "中国",
+"admin": "",
+"alias": [
+"金华",
+"金华市"
+],
+"source": "centroid"
+},
+{
+"name": "兴安盟",
+"en": "",
+"short": "兴安盟",
+"lng": 121.337256,
+"lat": 46.225595,
+"country": "中国",
+"admin": "",
+"alias": [
+"兴安盟"
+],
+"source": "centroid"
+},
+{
+"name": "盘锦市",
+"en": "",
+"short": "盘锦",
+"lng": 121.998796,
+"lat": 41.075011,
+"country": "中国",
+"admin": "",
+"alias": [
+"盘锦",
+"盘锦市"
+],
+"source": "centroid"
+},
+{
+"name": "雅安市",
+"en": "",
+"short": "雅安",
+"lng": 102.663854,
+"lat": 29.912206,
+"country": "中国",
+"admin": "",
+"alias": [
+"雅安",
+"雅安市"
+],
+"source": "centroid"
+},
+{
+"name": "亳州市",
+"en": "",
+"short": "亳州",
+"lng": 116.18033,
+"lat": 33.436167,
+"country": "中国",
+"admin": "",
+"alias": [
+"亳州",
+"亳州市"
+],
+"source": "centroid"
+},
+{
+"name": "商洛市",
+"en": "",
+"short": "商洛",
+"lng": 109.900599,
+"lat": 33.647692,
+"country": "中国",
+"admin": "",
+"alias": [
+"商洛",
+"商洛市"
+],
+"source": "centroid"
+},
+{
+"name": "盐城市",
+"en": "",
+"short": "盐城",
+"lng": 120.184264,
+"lat": 33.507939,
+"country": "中国",
+"admin": "",
+"alias": [
+"盐城",
+"盐城市"
+],
+"source": "centroid"
+},
+{
+"name": "汕头市",
+"en": "",
+"short": "汕头",
+"lng": 116.470175,
+"lat": 23.265567,
+"country": "中国",
+"admin": "",
+"alias": [
+"汕头",
+"汕头市"
+],
+"source": "centroid"
+},
+{
+"name": "安顺市",
+"en": "",
+"short": "安顺",
+"lng": 105.948859,
+"lat": 25.995448,
+"country": "中国",
+"admin": "",
+"alias": [
+"安顺",
+"安顺市"
+],
+"source": "centroid"
+},
+{
+"name": "黔南布依族苗族自治州",
+"en": "",
+"short": "黔南布依族苗族自治州",
+"lng": 107.249607,
+"lat": 26.014767,
+"country": "中国",
+"admin": "",
+"alias": [
+"黔南布依族苗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "厦门市",
+"en": "Xiamen",
+"short": "厦门",
+"lng": 118.0894,
+"lat": 24.4798,
+"country": "中国",
+"admin": "",
+"alias": [
+"Xiamen",
+"厦门",
+"厦门市"
+],
+"source": "manual"
+},
+{
+"name": "太子山天然林保护区",
+"en": "",
+"short": "太子山天然林保护区",
+"lng": 103.290546,
+"lat": 35.237796,
+"country": "中国",
+"admin": "",
+"alias": [
+"太子山天然林保护区"
+],
+"source": "centroid"
+},
+{
+"name": "阿克苏地区",
+"en": "",
+"short": "阿克苏地区",
+"lng": 81.54203,
+"lat": 40.95175,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿克苏地区"
+],
+"source": "centroid"
+},
+{
+"name": "红河哈尼族彝族自治州",
+"en": "",
+"short": "红河哈尼族彝族自治州",
+"lng": 103.034549,
+"lat": 23.441474,
+"country": "中国",
+"admin": "",
+"alias": [
+"红河哈尼族彝族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "甘南藏族自治州",
+"en": "",
+"short": "甘南藏族自治州",
+"lng": 102.765703,
+"lat": 34.320395,
+"country": "中国",
+"admin": "",
+"alias": [
+"甘南藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "太原市",
+"en": "Taiyuan",
+"short": "太原",
+"lng": 112.5489,
+"lat": 37.8706,
+"country": "中国",
+"admin": "",
+"alias": [
+"Taiyuan",
+"太原",
+"太原市"
+],
+"source": "manual"
+},
+{
+"name": "常德市",
+"en": "",
+"short": "常德",
+"lng": 111.519542,
+"lat": 29.300709,
+"country": "中国",
+"admin": "",
+"alias": [
+"常德",
+"常德市"
+],
+"source": "centroid"
+},
+{
+"name": "牡丹江市",
+"en": "",
+"short": "牡丹江",
+"lng": 129.886776,
+"lat": 44.596075,
+"country": "中国",
+"admin": "",
+"alias": [
+"牡丹江",
+"牡丹江市"
+],
+"source": "centroid"
+},
+{
+"name": "淮南市",
+"en": "",
+"short": "淮南",
+"lng": 116.768535,
+"lat": 32.472121,
+"country": "中国",
+"admin": "",
+"alias": [
+"淮南",
+"淮南市"
+],
+"source": "centroid"
+},
+{
+"name": "德阳市",
+"en": "",
+"short": "德阳",
+"lng": 104.435342,
+"lat": 31.130028,
+"country": "中国",
+"admin": "",
+"alias": [
+"德阳",
+"德阳市"
+],
+"source": "centroid"
+},
+{
+"name": "威海市",
+"en": "",
+"short": "威海",
+"lng": 121.982913,
+"lat": 37.119314,
+"country": "中国",
+"admin": "",
+"alias": [
+"威海",
+"威海市"
+],
+"source": "centroid"
+},
+{
+"name": "秦皇岛市",
+"en": "",
+"short": "秦皇岛",
+"lng": 119.184308,
+"lat": 40.087615,
+"country": "中国",
+"admin": "",
+"alias": [
+"秦皇岛",
+"秦皇岛市"
+],
+"source": "centroid"
+},
+{
+"name": "绍兴市",
+"en": "Shaoxing",
+"short": "绍兴",
+"lng": 120.582,
+"lat": 30.002,
+"country": "中国",
+"admin": "",
+"alias": [
+"Shaoxing",
+"绍兴",
+"绍兴市"
+],
+"source": "manual"
+},
+{
+"name": "阳江市",
+"en": "",
+"short": "阳江",
+"lng": 111.771981,
+"lat": 22.036081,
+"country": "中国",
+"admin": "",
+"alias": [
+"阳江",
+"阳江市"
+],
+"source": "centroid"
+},
+{
+"name": "铁岭市",
+"en": "",
+"short": "铁岭",
+"lng": 124.170499,
+"lat": 42.642492,
+"country": "中国",
+"admin": "",
+"alias": [
+"铁岭",
+"铁岭市"
+],
+"source": "centroid"
+},
+{
+"name": "达州市",
+"en": "",
+"short": "达州",
+"lng": 107.64465,
+"lat": 31.366234,
+"country": "中国",
+"admin": "",
+"alias": [
+"达州",
+"达州市"
+],
+"source": "centroid"
+},
+{
+"name": "池州市",
+"en": "",
+"short": "池州",
+"lng": 117.3656,
+"lat": 30.284344,
+"country": "中国",
+"admin": "",
+"alias": [
+"池州",
+"池州市"
+],
+"source": "centroid"
+},
+{
+"name": "淮安市",
+"en": "",
+"short": "淮安",
+"lng": 118.963799,
+"lat": 33.352871,
+"country": "中国",
+"admin": "",
+"alias": [
+"淮安",
+"淮安市"
+],
+"source": "centroid"
+},
+{
+"name": "遵义市",
+"en": "",
+"short": "遵义",
+"lng": 107.084981,
+"lat": 28.168126,
+"country": "中国",
+"admin": "",
+"alias": [
+"遵义",
+"遵义市"
+],
+"source": "centroid"
+},
+{
+"name": "黔东南苗族侗族自治州",
+"en": "",
+"short": "黔东南苗族侗族自治州",
+"lng": 108.556546,
+"lat": 26.504208,
+"country": "中国",
+"admin": "",
+"alias": [
+"黔东南苗族侗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "莆田市",
+"en": "",
+"short": "莆田",
+"lng": 118.882408,
+"lat": 25.454704,
+"country": "中国",
+"admin": "",
+"alias": [
+"莆田",
+"莆田市"
+],
+"source": "centroid"
+},
+{
+"name": "南昌市",
+"en": "Nanchang",
+"short": "南昌",
+"lng": 115.8581,
+"lat": 28.682,
+"country": "中国",
+"admin": "",
+"alias": [
+"Nanchang",
+"南昌",
+"南昌市"
+],
+"source": "manual"
+},
+{
+"name": "佛山市",
+"en": "Foshan",
+"short": "佛山",
+"lng": 113.122,
+"lat": 23.0288,
+"country": "中国",
+"admin": "",
+"alias": [
+"Foshan",
+"佛山",
+"佛山市"
+],
+"source": "manual"
+},
+{
+"name": "大同市",
+"en": "",
+"short": "大同",
+"lng": 113.720516,
+"lat": 39.899917,
+"country": "中国",
+"admin": "",
+"alias": [
+"大同",
+"大同市"
+],
+"source": "centroid"
+},
+{
+"name": "昆明市",
+"en": "Kunming",
+"short": "昆明",
+"lng": 102.8329,
+"lat": 24.8801,
+"country": "中国",
+"admin": "",
+"alias": [
+"Kunming",
+"昆明",
+"昆明市"
+],
+"source": "manual"
+},
+{
+"name": "张家界市",
+"en": "",
+"short": "张家界",
+"lng": 110.52684,
+"lat": 29.392535,
+"country": "中国",
+"admin": "",
+"alias": [
+"张家界",
+"张家界市"
+],
+"source": "centroid"
+},
+{
+"name": "泸州市",
+"en": "",
+"short": "泸州",
+"lng": 105.666755,
+"lat": 28.440413,
+"country": "中国",
+"admin": "",
+"alias": [
+"泸州",
+"泸州市"
+],
+"source": "centroid"
+},
+{
+"name": "沈阳市",
+"en": "Shenyang",
+"short": "沈阳",
+"lng": 123.4315,
+"lat": 41.8057,
+"country": "中国",
+"admin": "",
+"alias": [
+"Shenyang",
+"沈阳",
+"沈阳市"
+],
+"source": "manual"
+},
+{
+"name": "邯郸市",
+"en": "",
+"short": "邯郸",
+"lng": 114.544511,
+"lat": 36.551448,
+"country": "中国",
+"admin": "",
+"alias": [
+"邯郸",
+"邯郸市"
+],
+"source": "centroid"
+},
+{
+"name": "马鞍山市",
+"en": "",
+"short": "马鞍山",
+"lng": 118.368543,
+"lat": 31.636858,
+"country": "中国",
+"admin": "",
+"alias": [
+"马鞍山",
+"马鞍山市"
+],
+"source": "centroid"
+},
+{
+"name": "日照市",
+"en": "",
+"short": "日照",
+"lng": 119.134552,
+"lat": 35.58339,
+"country": "中国",
+"admin": "",
+"alias": [
+"日照",
+"日照市"
+],
+"source": "centroid"
+},
+{
+"name": "三亚市",
+"en": "Sanya",
+"short": "三亚",
+"lng": 109.5082,
+"lat": 18.2479,
+"country": "中国",
+"admin": "",
+"alias": [
+"Sanya",
+"三亚",
+"三亚市"
+],
+"source": "manual"
+},
+{
+"name": "台湾省",
+"en": "",
+"short": "台湾省",
+"lng": 120.971318,
+"lat": 23.751192,
+"country": "中国",
+"admin": "",
+"alias": [
+"台湾省"
+],
+"source": "centroid"
+},
+{
+"name": "十堰市",
+"en": "",
+"short": "十堰",
+"lng": 110.441843,
+"lat": 32.457598,
+"country": "中国",
+"admin": "",
+"alias": [
+"十堰",
+"十堰市"
+],
+"source": "centroid"
+},
+{
+"name": "呼和浩特市",
+"en": "Hohhot",
+"short": "呼和浩特",
+"lng": 111.7492,
+"lat": 40.8424,
+"country": "中国",
+"admin": "",
+"alias": [
+"Hohhot",
+"呼和浩特",
+"呼和浩特市"
+],
+"source": "manual"
+},
+{
+"name": "德宏傣族景颇族自治州",
+"en": "",
+"short": "德宏傣族景颇族自治州",
+"lng": 98.085865,
+"lat": 24.558191,
+"country": "中国",
+"admin": "",
+"alias": [
+"德宏傣族景颇族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "梧州市",
+"en": "",
+"short": "梧州",
+"lng": 110.98996,
+"lat": 23.480779,
+"country": "中国",
+"admin": "",
+"alias": [
+"梧州",
+"梧州市"
+],
+"source": "centroid"
+},
+{
+"name": "枣庄市",
+"en": "",
+"short": "枣庄",
+"lng": 117.393142,
+"lat": 34.91651,
+"country": "中国",
+"admin": "",
+"alias": [
+"枣庄",
+"枣庄市"
+],
+"source": "centroid"
+},
+{
+"name": "安阳市",
+"en": "",
+"short": "安阳",
+"lng": 114.350495,
+"lat": 35.876413,
+"country": "中国",
+"admin": "",
+"alias": [
+"安阳",
+"安阳市"
+],
+"source": "centroid"
+},
+{
+"name": "怀化市",
+"en": "",
+"short": "怀化",
+"lng": 110.073974,
+"lat": 27.547196,
+"country": "中国",
+"admin": "",
+"alias": [
+"怀化",
+"怀化市"
+],
+"source": "centroid"
+},
+{
+"name": "阳泉市",
+"en": "",
+"short": "阳泉",
+"lng": 113.499391,
+"lat": 38.063882,
+"country": "中国",
+"admin": "",
+"alias": [
+"阳泉",
+"阳泉市"
+],
+"source": "centroid"
+},
+{
+"name": "保亭黎族苗族自治县",
+"en": "",
+"short": "保亭黎族苗族自治县",
+"lng": 109.646405,
+"lat": 18.591371,
+"country": "中国",
+"admin": "",
+"alias": [
+"保亭黎族苗族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "中农发山丹马场",
+"en": "",
+"short": "中农发山丹马场",
+"lng": 101.205273,
+"lat": 38.09412,
+"country": "中国",
+"admin": "",
+"alias": [
+"中农发山丹马场"
+],
+"source": "centroid"
+},
+{
+"name": "鹰潭市",
+"en": "",
+"short": "鹰潭",
+"lng": 117.108187,
+"lat": 28.224182,
+"country": "中国",
+"admin": "",
+"alias": [
+"鹰潭",
+"鹰潭市"
+],
+"source": "centroid"
+},
+{
+"name": "陵水黎族自治县",
+"en": "",
+"short": "陵水黎族自治县",
+"lng": 109.938032,
+"lat": 18.571429,
+"country": "中国",
+"admin": "",
+"alias": [
+"陵水黎族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "博尔塔拉蒙古自治州",
+"en": "",
+"short": "博尔塔拉蒙古自治州",
+"lng": 82.114059,
+"lat": 44.734276,
+"country": "中国",
+"admin": "",
+"alias": [
+"博尔塔拉蒙古自治州"
+],
+"source": "centroid"
+},
+{
+"name": "乐东黎族自治县",
+"en": "",
+"short": "乐东黎族自治县",
+"lng": 109.051839,
+"lat": 18.653779,
+"country": "中国",
+"admin": "",
+"alias": [
+"乐东黎族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "辽源市",
+"en": "",
+"short": "辽源",
+"lng": 125.304384,
+"lat": 42.810644,
+"country": "中国",
+"admin": "",
+"alias": [
+"辽源",
+"辽源市"
+],
+"source": "centroid"
+},
+{
+"name": "齐齐哈尔市",
+"en": "",
+"short": "齐齐哈尔",
+"lng": 124.544248,
+"lat": 47.699121,
+"country": "中国",
+"admin": "",
+"alias": [
+"齐齐哈尔",
+"齐齐哈尔市"
+],
+"source": "centroid"
+},
+{
+"name": "龙岩市",
+"en": "",
+"short": "龙岩",
+"lng": 116.737577,
+"lat": 25.292207,
+"country": "中国",
+"admin": "",
+"alias": [
+"龙岩",
+"龙岩市"
+],
+"source": "centroid"
+},
+{
+"name": "天门市",
+"en": "",
+"short": "天门",
+"lng": 113.112311,
+"lat": 30.644939,
+"country": "中国",
+"admin": "",
+"alias": [
+"天门",
+"天门市"
+],
+"source": "centroid"
+},
+{
+"name": "潜江市",
+"en": "",
+"short": "潜江",
+"lng": 112.756067,
+"lat": 30.339512,
+"country": "中国",
+"admin": "",
+"alias": [
+"潜江",
+"潜江市"
+],
+"source": "centroid"
+},
+{
+"name": "邢台市",
+"en": "",
+"short": "邢台",
+"lng": 114.817171,
+"lat": 37.212678,
+"country": "中国",
+"admin": "",
+"alias": [
+"邢台",
+"邢台市"
+],
+"source": "centroid"
+},
+{
+"name": "仙桃市",
+"en": "",
+"short": "仙桃",
+"lng": 113.374967,
+"lat": 30.290087,
+"country": "中国",
+"admin": "",
+"alias": [
+"仙桃",
+"仙桃市"
+],
+"source": "centroid"
+},
+{
+"name": "绥化市",
+"en": "",
+"short": "绥化",
+"lng": 126.645474,
+"lat": 46.89359,
+"country": "中国",
+"admin": "",
+"alias": [
+"绥化",
+"绥化市"
+],
+"source": "centroid"
+},
+{
+"name": "丹东市",
+"en": "",
+"short": "丹东",
+"lng": 124.407139,
+"lat": 40.540293,
+"country": "中国",
+"admin": "",
+"alias": [
+"丹东",
+"丹东市"
+],
+"source": "centroid"
+},
+{
+"name": "滨州市",
+"en": "",
+"short": "滨州",
+"lng": 117.837932,
+"lat": 37.531975,
+"country": "中国",
+"admin": "",
+"alias": [
+"滨州",
+"滨州市"
+],
+"source": "centroid"
+},
+{
+"name": "镇江市",
+"en": "",
+"short": "镇江",
+"lng": 119.454576,
+"lat": 32.016917,
+"country": "中国",
+"admin": "",
+"alias": [
+"镇江",
+"镇江市"
+],
+"source": "centroid"
+},
+{
+"name": "昌江黎族自治县",
+"en": "",
+"short": "昌江黎族自治县",
+"lng": 109.000638,
+"lat": 19.217635,
+"country": "中国",
+"admin": "",
+"alias": [
+"昌江黎族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "周口市",
+"en": "",
+"short": "周口",
+"lng": 114.877713,
+"lat": 33.722131,
+"country": "中国",
+"admin": "",
+"alias": [
+"周口",
+"周口市"
+],
+"source": "centroid"
+},
+{
+"name": "白沙黎族自治县",
+"en": "",
+"short": "白沙黎族自治县",
+"lng": 109.3478,
+"lat": 19.211513,
+"country": "中国",
+"admin": "",
+"alias": [
+"白沙黎族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "临高县",
+"en": "",
+"short": "临高县",
+"lng": 109.713038,
+"lat": 19.802564,
+"country": "中国",
+"admin": "",
+"alias": [
+"临高县"
+],
+"source": "centroid"
+},
+{
+"name": "吐鲁番市",
+"en": "",
+"short": "吐鲁番",
+"lng": 89.815983,
+"lat": 42.391413,
+"country": "中国",
+"admin": "",
+"alias": [
+"吐鲁番",
+"吐鲁番市"
+],
+"source": "centroid"
+},
+{
+"name": "澄迈县",
+"en": "",
+"short": "澄迈县",
+"lng": 109.985635,
+"lat": 19.688963,
+"country": "中国",
+"admin": "",
+"alias": [
+"澄迈县"
+],
+"source": "centroid"
+},
+{
+"name": "长沙市",
+"en": "Changsha",
+"short": "长沙",
+"lng": 112.9388,
+"lat": 28.2282,
+"country": "中国",
+"admin": "",
+"alias": [
+"Changsha",
+"长沙",
+"长沙市"
+],
+"source": "manual"
+},
+{
+"name": "屯昌县",
+"en": "",
+"short": "屯昌县",
+"lng": 110.051559,
+"lat": 19.343086,
+"country": "中国",
+"admin": "",
+"alias": [
+"屯昌县"
+],
+"source": "centroid"
+},
+{
+"name": "定安县",
+"en": "",
+"short": "定安县",
+"lng": 110.308017,
+"lat": 19.485072,
+"country": "中国",
+"admin": "",
+"alias": [
+"定安县"
+],
+"source": "centroid"
+},
+{
+"name": "海口市",
+"en": "Haikou",
+"short": "海口",
+"lng": 110.1999,
+"lat": 20.0442,
+"country": "中国",
+"admin": "",
+"alias": [
+"Haikou",
+"海口",
+"海口市"
+],
+"source": "manual"
+},
+{
+"name": "乐山市",
+"en": "",
+"short": "乐山",
+"lng": 103.570389,
+"lat": 29.216174,
+"country": "中国",
+"admin": "",
+"alias": [
+"乐山",
+"乐山市"
+],
+"source": "centroid"
+},
+{
+"name": "凉山彝族自治州",
+"en": "",
+"short": "凉山彝族自治州",
+"lng": 102.078726,
+"lat": 27.88799,
+"country": "中国",
+"admin": "",
+"alias": [
+"凉山彝族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "桂林市",
+"en": "Guilin",
+"short": "桂林",
+"lng": 110.29,
+"lat": 25.2736,
+"country": "中国",
+"admin": "",
+"alias": [
+"Guilin",
+"桂林",
+"桂林市"
+],
+"source": "manual"
+},
+{
+"name": "东营市",
+"en": "",
+"short": "东营",
+"lng": 118.600525,
+"lat": 37.628768,
+"country": "中国",
+"admin": "",
+"alias": [
+"东营",
+"东营市"
+],
+"source": "centroid"
+},
+{
+"name": "鹤壁市",
+"en": "",
+"short": "鹤壁",
+"lng": 114.311392,
+"lat": 35.721315,
+"country": "中国",
+"admin": "",
+"alias": [
+"鹤壁",
+"鹤壁市"
+],
+"source": "centroid"
+},
+{
+"name": "娄底市",
+"en": "",
+"short": "娄底",
+"lng": 111.614209,
+"lat": 27.739135,
+"country": "中国",
+"admin": "",
+"alias": [
+"娄底",
+"娄底市"
+],
+"source": "centroid"
+},
+{
+"name": "包头市",
+"en": "",
+"short": "包头",
+"lng": 110.259747,
+"lat": 41.550267,
+"country": "中国",
+"admin": "",
+"alias": [
+"包头",
+"包头市"
+],
+"source": "centroid"
+},
+{
+"name": "锡林郭勒盟",
+"en": "",
+"short": "锡林郭勒盟",
+"lng": 115.483408,
+"lat": 44.193066,
+"country": "中国",
+"admin": "",
+"alias": [
+"锡林郭勒盟"
+],
+"source": "centroid"
+},
+{
+"name": "琼中黎族苗族自治县",
+"en": "",
+"short": "琼中黎族苗族自治县",
+"lng": 109.850855,
+"lat": 19.035161,
+"country": "中国",
+"admin": "",
+"alias": [
+"琼中黎族苗族自治县"
+],
+"source": "centroid"
+},
+{
+"name": "长治市",
+"en": "",
+"short": "长治",
+"lng": 112.915617,
+"lat": 36.475606,
+"country": "中国",
+"admin": "",
+"alias": [
+"长治",
+"长治市"
+],
+"source": "centroid"
+},
+{
+"name": "赣州市",
+"en": "",
+"short": "赣州",
+"lng": 115.271266,
+"lat": 25.707439,
+"country": "中国",
+"admin": "",
+"alias": [
+"赣州",
+"赣州市"
+],
+"source": "centroid"
+},
+{
+"name": "莲花山风景林自然保护区",
+"en": "",
+"short": "莲花山风景林自然保护区",
+"lng": 103.762511,
+"lat": 34.957708,
+"country": "中国",
+"admin": "",
+"alias": [
+"莲花山风景林自然保护区"
+],
+"source": "centroid"
+},
+{
+"name": "通化市",
+"en": "",
+"short": "通化",
+"lng": 125.94948,
+"lat": 41.953031,
+"country": "中国",
+"admin": "",
+"alias": [
+"通化",
+"通化市"
+],
+"source": "centroid"
+},
+{
+"name": "巴音郭楞蒙古自治州",
+"en": "",
+"short": "巴音郭楞蒙古自治州",
+"lng": 87.462328,
+"lat": 39.494928,
+"country": "中国",
+"admin": "",
+"alias": [
+"巴音郭楞蒙古自治州"
+],
+"source": "centroid"
+},
+{
+"name": "上海市",
+"en": "Shanghai",
+"short": "上海",
+"lng": 121.4737,
+"lat": 31.2304,
+"country": "中国",
+"admin": "",
+"alias": [
+"Shanghai",
+"上海",
+"上海市"
+],
+"source": "manual"
+},
+{
+"name": "鸡西市",
+"en": "",
+"short": "鸡西",
+"lng": 132.283247,
+"lat": 45.629056,
+"country": "中国",
+"admin": "",
+"alias": [
+"鸡西",
+"鸡西市"
+],
+"source": "centroid"
+},
+{
+"name": "宁德市",
+"en": "",
+"short": "宁德",
+"lng": 119.469023,
+"lat": 26.977413,
+"country": "中国",
+"admin": "",
+"alias": [
+"宁德",
+"宁德市"
+],
+"source": "centroid"
+},
+{
+"name": "保定市",
+"en": "",
+"short": "保定",
+"lng": 115.170595,
+"lat": 39.021455,
+"country": "中国",
+"admin": "",
+"alias": [
+"保定",
+"保定市"
+],
+"source": "centroid"
+},
+{
+"name": "菏泽市",
+"en": "",
+"short": "菏泽",
+"lng": 115.690611,
+"lat": 35.152426,
+"country": "中国",
+"admin": "",
+"alias": [
+"菏泽",
+"菏泽市"
+],
+"source": "centroid"
+},
+{
+"name": "崇左市",
+"en": "",
+"short": "崇左",
+"lng": 107.273524,
+"lat": 22.502982,
+"country": "中国",
+"admin": "",
+"alias": [
+"崇左",
+"崇左市"
+],
+"source": "centroid"
+},
+{
+"name": "黑河市",
+"en": "",
+"short": "黑河",
+"lng": 126.985592,
+"lat": 49.262636,
+"country": "中国",
+"admin": "",
+"alias": [
+"黑河",
+"黑河市"
+],
+"source": "centroid"
+},
+{
+"name": "扬州市",
+"en": "",
+"short": "扬州",
+"lng": 119.473872,
+"lat": 32.737984,
+"country": "中国",
+"admin": "",
+"alias": [
+"扬州",
+"扬州市"
+],
+"source": "centroid"
+},
+{
+"name": "驻马店市",
+"en": "",
+"short": "驻马店",
+"lng": 114.149515,
+"lat": 32.923649,
+"country": "中国",
+"admin": "",
+"alias": [
+"驻马店",
+"驻马店市"
+],
+"source": "centroid"
+},
+{
+"name": "哈密市",
+"en": "",
+"short": "哈密",
+"lng": 93.515253,
+"lat": 43.038781,
+"country": "中国",
+"admin": "",
+"alias": [
+"哈密",
+"哈密市"
+],
+"source": "centroid"
+},
+{
+"name": "株洲市",
+"en": "",
+"short": "株洲",
+"lng": 113.516286,
+"lat": 27.120893,
+"country": "中国",
+"admin": "",
+"alias": [
+"株洲",
+"株洲市"
+],
+"source": "centroid"
+},
+{
+"name": "锦州市",
+"en": "",
+"short": "锦州",
+"lng": 121.613562,
+"lat": 41.460829,
+"country": "中国",
+"admin": "",
+"alias": [
+"锦州",
+"锦州市"
+],
+"source": "centroid"
+},
+{
+"name": "肇庆市",
+"en": "",
+"short": "肇庆",
+"lng": 112.204857,
+"lat": 23.537957,
+"country": "中国",
+"admin": "",
+"alias": [
+"肇庆",
+"肇庆市"
+],
+"source": "centroid"
+},
+{
+"name": "恩施土家族苗族自治州",
+"en": "",
+"short": "恩施土家族苗族自治州",
+"lng": 109.548083,
+"lat": 30.190443,
+"country": "中国",
+"admin": "",
+"alias": [
+"恩施土家族苗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "宜昌市",
+"en": "Yichang",
+"short": "宜昌",
+"lng": 111.2865,
+"lat": 30.6919,
+"country": "中国",
+"admin": "",
+"alias": [
+"Yichang",
+"宜昌",
+"宜昌市"
+],
+"source": "manual"
+},
+{
+"name": "怒江傈僳族自治州",
+"en": "",
+"short": "怒江傈僳族自治州",
+"lng": 98.870008,
+"lat": 26.959045,
+"country": "中国",
+"admin": "",
+"alias": [
+"怒江傈僳族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "柳州市",
+"en": "",
+"short": "柳州",
+"lng": 109.372002,
+"lat": 24.946169,
+"country": "中国",
+"admin": "",
+"alias": [
+"柳州",
+"柳州市"
+],
+"source": "centroid"
+},
+{
+"name": "平凉市",
+"en": "",
+"short": "平凉",
+"lng": 106.642889,
+"lat": 35.306184,
+"country": "中国",
+"admin": "",
+"alias": [
+"平凉",
+"平凉市"
+],
+"source": "centroid"
+},
+{
+"name": "眉山市",
+"en": "",
+"short": "眉山",
+"lng": 103.757899,
+"lat": 29.929814,
+"country": "中国",
+"admin": "",
+"alias": [
+"眉山",
+"眉山市"
+],
+"source": "centroid"
+},
+{
+"name": "青岛市",
+"en": "Qingdao",
+"short": "青岛",
+"lng": 120.3826,
+"lat": 36.0671,
+"country": "中国",
+"admin": "",
+"alias": [
+"Qingdao",
+"青岛",
+"青岛市"
+],
+"source": "manual"
+},
+{
+"name": "新乡市",
+"en": "",
+"short": "新乡",
+"lng": 114.087045,
+"lat": 35.262404,
+"country": "中国",
+"admin": "",
+"alias": [
+"新乡",
+"新乡市"
+],
+"source": "centroid"
+},
+{
+"name": "乌海市",
+"en": "",
+"short": "乌海",
+"lng": 106.86897,
+"lat": 39.426955,
+"country": "中国",
+"admin": "",
+"alias": [
+"乌海",
+"乌海市"
+],
+"source": "centroid"
+},
+{
+"name": "黔西南布依族苗族自治州",
+"en": "",
+"short": "黔西南布依族苗族自治州",
+"lng": 105.464199,
+"lat": 25.266527,
+"country": "中国",
+"admin": "",
+"alias": [
+"黔西南布依族苗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "晋城市",
+"en": "",
+"short": "晋城",
+"lng": 112.706045,
+"lat": 35.61021,
+"country": "中国",
+"admin": "",
+"alias": [
+"晋城",
+"晋城市"
+],
+"source": "centroid"
+},
+{
+"name": "广州市",
+"en": "Guangzhou",
+"short": "广州",
+"lng": 113.2644,
+"lat": 23.1291,
+"country": "中国",
+"admin": "",
+"alias": [
+"Guangzhou",
+"广州",
+"广州市"
+],
+"source": "manual"
+},
+{
+"name": "吉林市",
+"en": "",
+"short": "吉林",
+"lng": 126.84264,
+"lat": 43.578981,
+"country": "中国",
+"admin": "",
+"alias": [
+"吉林",
+"吉林市"
+],
+"source": "centroid"
+},
+{
+"name": "九江市",
+"en": "",
+"short": "九江",
+"lng": 115.451584,
+"lat": 29.322475,
+"country": "中国",
+"admin": "",
+"alias": [
+"九江",
+"九江市"
+],
+"source": "centroid"
+},
+{
+"name": "漳州市",
+"en": "",
+"short": "漳州",
+"lng": 117.443675,
+"lat": 24.377748,
+"country": "中国",
+"admin": "",
+"alias": [
+"漳州",
+"漳州市"
+],
+"source": "centroid"
+},
+{
+"name": "来宾市",
+"en": "",
+"short": "来宾",
+"lng": 109.412697,
+"lat": 23.854016,
+"country": "中国",
+"admin": "",
+"alias": [
+"来宾",
+"来宾市"
+],
+"source": "centroid"
+},
+{
+"name": "张家口市",
+"en": "",
+"short": "张家口",
+"lng": 115.031226,
+"lat": 40.86508,
+"country": "中国",
+"admin": "",
+"alias": [
+"张家口",
+"张家口市"
+],
+"source": "centroid"
+},
+{
+"name": "德州市",
+"en": "",
+"short": "德州",
+"lng": 116.647755,
+"lat": 37.246039,
+"country": "中国",
+"admin": "",
+"alias": [
+"德州",
+"德州市"
+],
+"source": "centroid"
+},
+{
+"name": "胡杨河市",
+"en": "",
+"short": "胡杨河",
+"lng": 84.797827,
+"lat": 44.805091,
+"country": "中国",
+"admin": "",
+"alias": [
+"胡杨河",
+"胡杨河市"
+],
+"source": "centroid"
+},
+{
+"name": "固原市",
+"en": "",
+"short": "固原",
+"lng": 106.183464,
+"lat": 35.916062,
+"country": "中国",
+"admin": "",
+"alias": [
+"固原",
+"固原市"
+],
+"source": "centroid"
+},
+{
+"name": "抚顺市",
+"en": "",
+"short": "抚顺",
+"lng": 124.654954,
+"lat": 41.833366,
+"country": "中国",
+"admin": "",
+"alias": [
+"抚顺",
+"抚顺市"
+],
+"source": "centroid"
+},
+{
+"name": "安庆市",
+"en": "",
+"short": "安庆",
+"lng": 116.48683,
+"lat": 30.576124,
+"country": "中国",
+"admin": "",
+"alias": [
+"安庆",
+"安庆市"
+],
+"source": "centroid"
+},
+{
+"name": "白杨市",
+"en": "",
+"short": "白杨",
+"lng": 82.87057,
+"lat": 46.747505,
+"country": "中国",
+"admin": "",
+"alias": [
+"白杨",
+"白杨市"
+],
+"source": "centroid"
+},
+{
+"name": "新星市",
+"en": "",
+"short": "新星",
+"lng": 93.952341,
+"lat": 42.837618,
+"country": "中国",
+"admin": "",
+"alias": [
+"新星",
+"新星市"
+],
+"source": "centroid"
+},
+{
+"name": "克拉玛依市",
+"en": "",
+"short": "克拉玛依",
+"lng": 85.208883,
+"lat": 45.545193,
+"country": "中国",
+"admin": "",
+"alias": [
+"克拉玛依",
+"克拉玛依市"
+],
+"source": "centroid"
+},
+{
+"name": "湘潭市",
+"en": "",
+"short": "湘潭",
+"lng": 112.602871,
+"lat": 27.731308,
+"country": "中国",
+"admin": "",
+"alias": [
+"湘潭",
+"湘潭市"
+],
+"source": "centroid"
+},
+{
+"name": "昆玉市",
+"en": "",
+"short": "昆玉",
+"lng": 78.456621,
+"lat": 37.696062,
+"country": "中国",
+"admin": "",
+"alias": [
+"昆玉",
+"昆玉市"
+],
+"source": "centroid"
+},
+{
+"name": "惠州市",
+"en": "",
+"short": "惠州",
+"lng": 114.497978,
+"lat": 23.244085,
+"country": "中国",
+"admin": "",
+"alias": [
+"惠州",
+"惠州市"
+],
+"source": "centroid"
+},
+{
+"name": "可克达拉市",
+"en": "",
+"short": "可克达拉",
+"lng": 80.600712,
+"lat": 43.998337,
+"country": "中国",
+"admin": "",
+"alias": [
+"可克达拉",
+"可克达拉市"
+],
+"source": "centroid"
+},
+{
+"name": "襄阳市",
+"en": "",
+"short": "襄阳",
+"lng": 111.936504,
+"lat": 31.931552,
+"country": "中国",
+"admin": "",
+"alias": [
+"襄阳",
+"襄阳市"
+],
+"source": "centroid"
+},
+{
+"name": "南宁市",
+"en": "Nanning",
+"short": "南宁",
+"lng": 108.3669,
+"lat": 22.817,
+"country": "中国",
+"admin": "",
+"alias": [
+"Nanning",
+"南宁",
+"南宁市"
+],
+"source": "manual"
+},
+{
+"name": "南充市",
+"en": "",
+"short": "南充",
+"lng": 106.203772,
+"lat": 31.195658,
+"country": "中国",
+"admin": "",
+"alias": [
+"南充",
+"南充市"
+],
+"source": "centroid"
+},
+{
+"name": "酒泉市",
+"en": "",
+"short": "酒泉",
+"lng": 96.055794,
+"lat": 40.259825,
+"country": "中国",
+"admin": "",
+"alias": [
+"酒泉",
+"酒泉市"
+],
+"source": "centroid"
+},
+{
+"name": "淄博市",
+"en": "",
+"short": "淄博",
+"lng": 118.053266,
+"lat": 36.607375,
+"country": "中国",
+"admin": "",
+"alias": [
+"淄博",
+"淄博市"
+],
+"source": "centroid"
+},
+{
+"name": "图木舒克市",
+"en": "",
+"short": "图木舒克",
+"lng": 79.162284,
+"lat": 39.870025,
+"country": "中国",
+"admin": "",
+"alias": [
+"图木舒克",
+"图木舒克市"
+],
+"source": "centroid"
+},
+{
+"name": "阿拉尔市",
+"en": "",
+"short": "阿拉尔",
+"lng": 81.310278,
+"lat": 40.598222,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿拉尔",
+"阿拉尔市"
+],
+"source": "centroid"
+},
+{
+"name": "焦作市",
+"en": "",
+"short": "焦作",
+"lng": 113.129362,
+"lat": 35.116596,
+"country": "中国",
+"admin": "",
+"alias": [
+"焦作",
+"焦作市"
+],
+"source": "centroid"
+},
+{
+"name": "石河子市",
+"en": "",
+"short": "石河子",
+"lng": 86.035133,
+"lat": 44.305301,
+"country": "中国",
+"admin": "",
+"alias": [
+"石河子",
+"石河子市"
+],
+"source": "centroid"
+},
+{
+"name": "赤峰市",
+"en": "",
+"short": "赤峰",
+"lng": 118.871414,
+"lat": 43.220733,
+"country": "中国",
+"admin": "",
+"alias": [
+"赤峰",
+"赤峰市"
+],
+"source": "centroid"
+},
+{
+"name": "双河市",
+"en": "",
+"short": "双河",
+"lng": 82.457045,
+"lat": 44.82694,
+"country": "中国",
+"admin": "",
+"alias": [
+"双河",
+"双河市"
+],
+"source": "centroid"
+},
+{
+"name": "铁门关市",
+"en": "",
+"short": "铁门关",
+"lng": 88.910747,
+"lat": 39.193532,
+"country": "中国",
+"admin": "",
+"alias": [
+"铁门关",
+"铁门关市"
+],
+"source": "centroid"
+},
+{
+"name": "北屯市",
+"en": "",
+"short": "北屯",
+"lng": 87.95553,
+"lat": 47.241625,
+"country": "中国",
+"admin": "",
+"alias": [
+"北屯",
+"北屯市"
+],
+"source": "centroid"
+},
+{
+"name": "五家渠市",
+"en": "",
+"short": "五家渠",
+"lng": 87.554678,
+"lat": 44.361356,
+"country": "中国",
+"admin": "",
+"alias": [
+"五家渠",
+"五家渠市"
+],
+"source": "centroid"
+},
+{
+"name": "韶关市",
+"en": "",
+"short": "韶关",
+"lng": 113.773748,
+"lat": 24.818513,
+"country": "中国",
+"admin": "",
+"alias": [
+"韶关",
+"韶关市"
+],
+"source": "centroid"
+},
+{
+"name": "朔州市",
+"en": "",
+"short": "朔州",
+"lng": 112.63943,
+"lat": 39.618802,
+"country": "中国",
+"admin": "",
+"alias": [
+"朔州",
+"朔州市"
+],
+"source": "centroid"
+},
+{
+"name": "四平市",
+"en": "",
+"short": "四平",
+"lng": 124.383231,
+"lat": 43.483002,
+"country": "中国",
+"admin": "",
+"alias": [
+"四平",
+"四平市"
+],
+"source": "centroid"
+},
+{
+"name": "新余市",
+"en": "",
+"short": "新余",
+"lng": 114.852538,
+"lat": 27.845186,
+"country": "中国",
+"admin": "",
+"alias": [
+"新余",
+"新余市"
+],
+"source": "centroid"
+},
+{
+"name": "南平市",
+"en": "",
+"short": "南平",
+"lng": 118.142285,
+"lat": 27.340369,
+"country": "中国",
+"admin": "",
+"alias": [
+"南平",
+"南平市"
+],
+"source": "centroid"
+},
+{
+"name": "哈尔滨市",
+"en": "Harbin",
+"short": "哈尔滨",
+"lng": 126.5349,
+"lat": 45.8038,
+"country": "中国",
+"admin": "",
+"alias": [
+"Harbin",
+"哈尔滨",
+"哈尔滨市"
+],
+"source": "manual"
+},
+{
+"name": "成都市",
+"en": "Chengdu",
+"short": "成都",
+"lng": 104.0665,
+"lat": 30.5723,
+"country": "中国",
+"admin": "",
+"alias": [
+"Chengdu",
+"成都",
+"成都市"
+],
+"source": "manual"
+},
+{
+"name": "河池市",
+"en": "",
+"short": "河池",
+"lng": 107.84079,
+"lat": 24.643203,
+"country": "中国",
+"admin": "",
+"alias": [
+"河池",
+"河池市"
+],
+"source": "centroid"
+},
+{
+"name": "中卫市",
+"en": "",
+"short": "中卫",
+"lng": 105.502215,
+"lat": 37.018603,
+"country": "中国",
+"admin": "",
+"alias": [
+"中卫",
+"中卫市"
+],
+"source": "centroid"
+},
+{
+"name": "本溪市",
+"en": "",
+"short": "本溪",
+"lng": 124.567446,
+"lat": 41.228374,
+"country": "中国",
+"admin": "",
+"alias": [
+"本溪",
+"本溪市"
+],
+"source": "centroid"
+},
+{
+"name": "承德市",
+"en": "",
+"short": "承德",
+"lng": 117.546528,
+"lat": 41.346802,
+"country": "中国",
+"admin": "",
+"alias": [
+"承德",
+"承德市"
+],
+"source": "centroid"
+},
+{
+"name": "聊城市",
+"en": "",
+"short": "聊城",
+"lng": 115.880836,
+"lat": 36.458654,
+"country": "中国",
+"admin": "",
+"alias": [
+"聊城",
+"聊城市"
+],
+"source": "centroid"
+},
+{
+"name": "衡阳市",
+"en": "",
+"short": "衡阳",
+"lng": 112.574315,
+"lat": 26.794186,
+"country": "中国",
+"admin": "",
+"alias": [
+"衡阳",
+"衡阳市"
+],
+"source": "centroid"
+},
+{
+"name": "湘西土家族苗族自治州",
+"en": "",
+"short": "湘西土家族苗族自治州",
+"lng": 109.726645,
+"lat": 28.694308,
+"country": "中国",
+"admin": "",
+"alias": [
+"湘西土家族苗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "杭州市",
+"en": "Hangzhou",
+"short": "杭州",
+"lng": 120.1551,
+"lat": 30.2741,
+"country": "中国",
+"admin": "",
+"alias": [
+"Hangzhou",
+"杭州",
+"杭州市"
+],
+"source": "manual"
+},
+{
+"name": "玉树藏族自治州",
+"en": "",
+"short": "玉树藏族自治州",
+"lng": 94.32097,
+"lat": 34.211366,
+"country": "中国",
+"admin": "",
+"alias": [
+"玉树藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "武威市",
+"en": "",
+"short": "武威",
+"lng": 103.059586,
+"lat": 38.176497,
+"country": "中国",
+"admin": "",
+"alias": [
+"武威",
+"武威市"
+],
+"source": "centroid"
+},
+{
+"name": "临夏回族自治州",
+"en": "",
+"short": "临夏回族自治州",
+"lng": 103.277929,
+"lat": 35.671376,
+"country": "中国",
+"admin": "",
+"alias": [
+"临夏回族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "黄山市",
+"en": "",
+"short": "黄山",
+"lng": 118.070932,
+"lat": 29.906467,
+"country": "中国",
+"admin": "",
+"alias": [
+"黄山",
+"黄山市"
+],
+"source": "centroid"
+},
+{
+"name": "徐州市",
+"en": "Xuzhou",
+"short": "徐州",
+"lng": 117.1848,
+"lat": 34.2618,
+"country": "中国",
+"admin": "",
+"alias": [
+"Xuzhou",
+"徐州",
+"徐州市"
+],
+"source": "manual"
+},
+{
+"name": "济宁市",
+"en": "",
+"short": "济宁",
+"lng": 116.73135,
+"lat": 35.375329,
+"country": "中国",
+"admin": "",
+"alias": [
+"济宁",
+"济宁市"
+],
+"source": "centroid"
+},
+{
+"name": "揭阳市",
+"en": "",
+"short": "揭阳",
+"lng": 116.11727,
+"lat": 23.338195,
+"country": "中国",
+"admin": "",
+"alias": [
+"揭阳",
+"揭阳市"
+],
+"source": "centroid"
+},
+{
+"name": "那曲市",
+"en": "",
+"short": "那曲",
+"lng": 89.263894,
+"lat": 32.739975,
+"country": "中国",
+"admin": "",
+"alias": [
+"那曲",
+"那曲市"
+],
+"source": "centroid"
+},
+{
+"name": "郑州市",
+"en": "Zhengzhou",
+"short": "郑州",
+"lng": 113.6254,
+"lat": 34.7466,
+"country": "中国",
+"admin": "",
+"alias": [
+"Zhengzhou",
+"郑州",
+"郑州市"
+],
+"source": "manual"
+},
+{
+"name": "通辽市",
+"en": "",
+"short": "通辽",
+"lng": 121.570159,
+"lat": 43.816354,
+"country": "中国",
+"admin": "",
+"alias": [
+"通辽",
+"通辽市"
+],
+"source": "centroid"
+},
+{
+"name": "贵港市",
+"en": "",
+"short": "贵港",
+"lng": 109.998652,
+"lat": 23.308245,
+"country": "中国",
+"admin": "",
+"alias": [
+"贵港",
+"贵港市"
+],
+"source": "centroid"
+},
+{
+"name": "安康市",
+"en": "",
+"short": "安康",
+"lng": 108.92618,
+"lat": 32.759474,
+"country": "中国",
+"admin": "",
+"alias": [
+"安康",
+"安康市"
+],
+"source": "centroid"
+},
+{
+"name": "昌吉回族自治州",
+"en": "",
+"short": "昌吉回族自治州",
+"lng": 89.788694,
+"lat": 44.344502,
+"country": "中国",
+"admin": "",
+"alias": [
+"昌吉回族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "晋中市",
+"en": "",
+"short": "晋中",
+"lng": 112.962148,
+"lat": 37.326281,
+"country": "中国",
+"admin": "",
+"alias": [
+"晋中",
+"晋中市"
+],
+"source": "centroid"
+},
+{
+"name": "大庆市",
+"en": "",
+"short": "大庆",
+"lng": 124.699381,
+"lat": 46.346022,
+"country": "中国",
+"admin": "",
+"alias": [
+"大庆",
+"大庆市"
+],
+"source": "centroid"
+},
+{
+"name": "普洱市",
+"en": "",
+"short": "普洱",
+"lng": 100.720448,
+"lat": 23.186452,
+"country": "中国",
+"admin": "",
+"alias": [
+"普洱",
+"普洱市"
+],
+"source": "centroid"
+},
+{
+"name": "白城市",
+"en": "",
+"short": "白城",
+"lng": 123.010231,
+"lat": 45.344389,
+"country": "中国",
+"admin": "",
+"alias": [
+"白城",
+"白城市"
+],
+"source": "centroid"
+},
+{
+"name": "香港特别行政区",
+"en": "Hong Kong",
+"short": "香港特别行政区",
+"lng": 114.1694,
+"lat": 22.3193,
+"country": "中国",
+"admin": "",
+"alias": [
+"Hong Kong",
+"香港特别行政区"
+],
+"source": "manual"
+},
+{
+"name": "石嘴山市",
+"en": "",
+"short": "石嘴山",
+"lng": 106.513358,
+"lat": 39.006852,
+"country": "中国",
+"admin": "",
+"alias": [
+"石嘴山",
+"石嘴山市"
+],
+"source": "centroid"
+},
+{
+"name": "荆州市",
+"en": "",
+"short": "荆州",
+"lng": 112.571351,
+"lat": 29.995078,
+"country": "中国",
+"admin": "",
+"alias": [
+"荆州",
+"荆州市"
+],
+"source": "centroid"
+},
+{
+"name": "沧州市",
+"en": "",
+"short": "沧州",
+"lng": 116.754401,
+"lat": 38.265644,
+"country": "中国",
+"admin": "",
+"alias": [
+"沧州",
+"沧州市"
+],
+"source": "centroid"
+},
+{
+"name": "三门峡市",
+"en": "",
+"short": "三门峡",
+"lng": 111.106209,
+"lat": 34.361759,
+"country": "中国",
+"admin": "",
+"alias": [
+"三门峡",
+"三门峡市"
+],
+"source": "centroid"
+},
+{
+"name": "海西蒙古族藏族自治州",
+"en": "",
+"short": "海西蒙古族藏族自治州",
+"lng": 95.118026,
+"lat": 37.223046,
+"country": "中国",
+"admin": "",
+"alias": [
+"海西蒙古族藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "云浮市",
+"en": "",
+"short": "云浮",
+"lng": 111.794162,
+"lat": 22.815617,
+"country": "中国",
+"admin": "",
+"alias": [
+"云浮",
+"云浮市"
+],
+"source": "centroid"
+},
+{
+"name": "张掖市",
+"en": "",
+"short": "张掖",
+"lng": 99.615343,
+"lat": 39.072283,
+"country": "中国",
+"admin": "",
+"alias": [
+"张掖",
+"张掖市"
+],
+"source": "centroid"
+},
+{
+"name": "滁州市",
+"en": "",
+"short": "滁州",
+"lng": 118.101567,
+"lat": 32.544429,
+"country": "中国",
+"admin": "",
+"alias": [
+"滁州",
+"滁州市"
+],
+"source": "centroid"
+},
+{
+"name": "泰安市",
+"en": "",
+"short": "泰安",
+"lng": 117.025679,
+"lat": 36.001055,
+"country": "中国",
+"admin": "",
+"alias": [
+"泰安",
+"泰安市"
+],
+"source": "centroid"
+},
+{
+"name": "无锡市",
+"en": "Wuxi",
+"short": "无锡",
+"lng": 120.3119,
+"lat": 31.4912,
+"country": "中国",
+"admin": "",
+"alias": [
+"Wuxi",
+"无锡",
+"无锡市"
+],
+"source": "manual"
+},
+{
+"name": "大兴安岭地区",
+"en": "",
+"short": "大兴安岭地区",
+"lng": 124.199787,
+"lat": 52.326427,
+"country": "中国",
+"admin": "",
+"alias": [
+"大兴安岭地区"
+],
+"source": "centroid"
+},
+{
+"name": "鄂尔多斯市",
+"en": "",
+"short": "鄂尔多斯",
+"lng": 108.629516,
+"lat": 39.4122,
+"country": "中国",
+"admin": "",
+"alias": [
+"鄂尔多斯",
+"鄂尔多斯市"
+],
+"source": "centroid"
+},
+{
+"name": "阿拉善盟",
+"en": "",
+"short": "阿拉善盟",
+"lng": 102.447642,
+"lat": 40.497352,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿拉善盟"
+],
+"source": "centroid"
+},
+{
+"name": "山南市",
+"en": "",
+"short": "山南",
+"lng": 92.268554,
+"lat": 28.300637,
+"country": "中国",
+"admin": "",
+"alias": [
+"山南",
+"山南市"
+],
+"source": "centroid"
+},
+{
+"name": "开封市",
+"en": "",
+"short": "开封",
+"lng": 114.534598,
+"lat": 34.603803,
+"country": "中国",
+"admin": "",
+"alias": [
+"开封",
+"开封市"
+],
+"source": "centroid"
+},
+{
+"name": "重庆市",
+"en": "Chongqing",
+"short": "重庆",
+"lng": 106.5516,
+"lat": 29.563,
+"country": "中国",
+"admin": "",
+"alias": [
+"Chongqing",
+"重庆",
+"重庆市"
+],
+"source": "manual"
+},
+{
+"name": "钦州市",
+"en": "",
+"short": "钦州",
+"lng": 109.024842,
+"lat": 22.183218,
+"country": "中国",
+"admin": "",
+"alias": [
+"钦州",
+"钦州市"
+],
+"source": "centroid"
+},
+{
+"name": "榆林市",
+"en": "",
+"short": "榆林",
+"lng": 109.56765,
+"lat": 38.037915,
+"country": "中国",
+"admin": "",
+"alias": [
+"榆林",
+"榆林市"
+],
+"source": "centroid"
+},
+{
+"name": "伊春市",
+"en": "",
+"short": "伊春",
+"lng": 129.212869,
+"lat": 47.813094,
+"country": "中国",
+"admin": "",
+"alias": [
+"伊春",
+"伊春市"
+],
+"source": "centroid"
+},
+{
+"name": "运城市",
+"en": "",
+"short": "运城",
+"lng": 111.065586,
+"lat": 35.186784,
+"country": "中国",
+"admin": "",
+"alias": [
+"运城",
+"运城市"
+],
+"source": "centroid"
+},
+{
+"name": "丽江市",
+"en": "Lijiang",
+"short": "丽江",
+"lng": 100.233,
+"lat": 26.8721,
+"country": "中国",
+"admin": "",
+"alias": [
+"Lijiang",
+"丽江",
+"丽江市"
+],
+"source": "manual"
+},
+{
+"name": "黄冈市",
+"en": "",
+"short": "黄冈",
+"lng": 115.338716,
+"lat": 30.716632,
+"country": "中国",
+"admin": "",
+"alias": [
+"黄冈",
+"黄冈市"
+],
+"source": "centroid"
+},
+{
+"name": "吴忠市",
+"en": "",
+"short": "吴忠",
+"lng": 106.529659,
+"lat": 37.461417,
+"country": "中国",
+"admin": "",
+"alias": [
+"吴忠",
+"吴忠市"
+],
+"source": "centroid"
+},
+{
+"name": "南阳市",
+"en": "",
+"short": "南阳",
+"lng": 112.284291,
+"lat": 33.043224,
+"country": "中国",
+"admin": "",
+"alias": [
+"南阳",
+"南阳市"
+],
+"source": "centroid"
+},
+{
+"name": "乌鲁木齐市",
+"en": "Urumqi",
+"short": "乌鲁木齐",
+"lng": 87.6168,
+"lat": 43.8256,
+"country": "中国",
+"admin": "",
+"alias": [
+"Urumqi",
+"乌鲁木齐",
+"乌鲁木齐市"
+],
+"source": "manual"
+},
+{
+"name": "和田地区",
+"en": "",
+"short": "和田地区",
+"lng": 80.915766,
+"lat": 37.072863,
+"country": "中国",
+"admin": "",
+"alias": [
+"和田地区"
+],
+"source": "centroid"
+},
+{
+"name": "海南藏族自治州",
+"en": "",
+"short": "海南藏族自治州",
+"lng": 100.251835,
+"lat": 35.902733,
+"country": "中国",
+"admin": "",
+"alias": [
+"海南藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "海东市",
+"en": "",
+"short": "海东",
+"lng": 102.342958,
+"lat": 36.332077,
+"country": "中国",
+"admin": "",
+"alias": [
+"海东",
+"海东市"
+],
+"source": "centroid"
+},
+{
+"name": "武汉市",
+"en": "Wuhan",
+"short": "武汉",
+"lng": 114.3055,
+"lat": 30.5928,
+"country": "中国",
+"admin": "",
+"alias": [
+"Wuhan",
+"武汉",
+"武汉市"
+],
+"source": "manual"
+},
+{
+"name": "儋州市",
+"en": "",
+"short": "儋州",
+"lng": 109.400519,
+"lat": 19.569969,
+"country": "中国",
+"admin": "",
+"alias": [
+"儋州",
+"儋州市"
+],
+"source": "centroid"
+},
+{
+"name": "甘孜藏族自治州",
+"en": "",
+"short": "甘孜藏族自治州",
+"lng": 99.997121,
+"lat": 30.949445,
+"country": "中国",
+"admin": "",
+"alias": [
+"甘孜藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "内江市",
+"en": "",
+"short": "内江",
+"lng": 104.910325,
+"lat": 29.641625,
+"country": "中国",
+"admin": "",
+"alias": [
+"内江",
+"内江市"
+],
+"source": "centroid"
+},
+{
+"name": "烟台市",
+"en": "Yantai",
+"short": "烟台",
+"lng": 121.4479,
+"lat": 37.4638,
+"country": "中国",
+"admin": "",
+"alias": [
+"Yantai",
+"烟台",
+"烟台市"
+],
+"source": "manual"
+},
+{
+"name": "南京市",
+"en": "Nanjing",
+"short": "南京",
+"lng": 118.7969,
+"lat": 32.0603,
+"country": "中国",
+"admin": "",
+"alias": [
+"Nanjing",
+"南京",
+"南京市"
+],
+"source": "manual"
+},
+{
+"name": "白银市",
+"en": "",
+"short": "白银",
+"lng": 104.62075,
+"lat": 36.613346,
+"country": "中国",
+"admin": "",
+"alias": [
+"白银",
+"白银市"
+],
+"source": "centroid"
+},
+{
+"name": "郴州市",
+"en": "",
+"short": "郴州",
+"lng": 113.136123,
+"lat": 25.812172,
+"country": "中国",
+"admin": "",
+"alias": [
+"郴州",
+"郴州市"
+],
+"source": "centroid"
+},
+{
+"name": "呼伦贝尔市",
+"en": "",
+"short": "呼伦贝尔",
+"lng": 121.195958,
+"lat": 49.660879,
+"country": "中国",
+"admin": "",
+"alias": [
+"呼伦贝尔",
+"呼伦贝尔市"
+],
+"source": "centroid"
+},
+{
+"name": "防城港市",
+"en": "",
+"short": "防城港",
+"lng": 107.998063,
+"lat": 21.882122,
+"country": "中国",
+"admin": "",
+"alias": [
+"防城港",
+"防城港市"
+],
+"source": "centroid"
+},
+{
+"name": "北京市",
+"en": "Beijing",
+"short": "北京",
+"lng": 116.3974,
+"lat": 39.9093,
+"country": "中国",
+"admin": "",
+"alias": [
+"Beijing",
+"北京",
+"北京市"
+],
+"source": "manual"
+},
+{
+"name": "洛阳市",
+"en": "Luoyang",
+"short": "洛阳",
+"lng": 112.454,
+"lat": 34.6197,
+"country": "中国",
+"admin": "",
+"alias": [
+"Luoyang",
+"洛阳",
+"洛阳市"
+],
+"source": "manual"
+},
+{
+"name": "澳门特别行政区",
+"en": "Macau",
+"short": "澳门特别行政区",
+"lng": 113.5439,
+"lat": 22.1987,
+"country": "中国",
+"admin": "",
+"alias": [
+"Macau",
+"澳门特别行政区"
+],
+"source": "manual"
+},
+{
+"name": "汉中市",
+"en": "",
+"short": "汉中",
+"lng": 107.102544,
+"lat": 33.088993,
+"country": "中国",
+"admin": "",
+"alias": [
+"汉中",
+"汉中市"
+],
+"source": "centroid"
+},
+{
+"name": "吉安市",
+"en": "",
+"short": "吉安",
+"lng": 114.824506,
+"lat": 26.973061,
+"country": "中国",
+"admin": "",
+"alias": [
+"吉安",
+"吉安市"
+],
+"source": "centroid"
+},
+{
+"name": "丽水市",
+"en": "",
+"short": "丽水",
+"lng": 119.512284,
+"lat": 28.200143,
+"country": "中国",
+"admin": "",
+"alias": [
+"丽水",
+"丽水市"
+],
+"source": "centroid"
+},
+{
+"name": "忻州市",
+"en": "",
+"short": "忻州",
+"lng": 112.408581,
+"lat": 38.881893,
+"country": "中国",
+"admin": "",
+"alias": [
+"忻州",
+"忻州市"
+],
+"source": "centroid"
+},
+{
+"name": "中山市",
+"en": "",
+"short": "中山",
+"lng": 113.385902,
+"lat": 22.521043,
+"country": "中国",
+"admin": "",
+"alias": [
+"中山",
+"中山市"
+],
+"source": "centroid"
+},
+{
+"name": "鹤岗市",
+"en": "",
+"short": "鹤岗",
+"lng": 130.800711,
+"lat": 47.639756,
+"country": "中国",
+"admin": "",
+"alias": [
+"鹤岗",
+"鹤岗市"
+],
+"source": "centroid"
+},
+{
+"name": "白山市",
+"en": "",
+"short": "白山",
+"lng": 127.283058,
+"lat": 42.0689,
+"country": "中国",
+"admin": "",
+"alias": [
+"白山",
+"白山市"
+],
+"source": "centroid"
+},
+{
+"name": "咸宁市",
+"en": "",
+"short": "咸宁",
+"lng": 114.174276,
+"lat": 29.62486,
+"country": "中国",
+"admin": "",
+"alias": [
+"咸宁",
+"咸宁市"
+],
+"source": "centroid"
+},
+{
+"name": "宿迁市",
+"en": "",
+"short": "宿迁",
+"lng": 118.51983,
+"lat": 33.783946,
+"country": "中国",
+"admin": "",
+"alias": [
+"宿迁",
+"宿迁市"
+],
+"source": "centroid"
+},
+{
+"name": "济源市",
+"en": "",
+"short": "济源",
+"lng": 112.39238,
+"lat": 35.099599,
+"country": "中国",
+"admin": "",
+"alias": [
+"济源",
+"济源市"
+],
+"source": "centroid"
+},
+{
+"name": "营口市",
+"en": "",
+"short": "营口",
+"lng": 122.463361,
+"lat": 40.391529,
+"country": "中国",
+"admin": "",
+"alias": [
+"营口",
+"营口市"
+],
+"source": "centroid"
+},
+{
+"name": "商丘市",
+"en": "",
+"short": "商丘",
+"lng": 115.697894,
+"lat": 34.289562,
+"country": "中国",
+"admin": "",
+"alias": [
+"商丘",
+"商丘市"
+],
+"source": "centroid"
+},
+{
+"name": "果洛藏族自治州",
+"en": "",
+"short": "果洛藏族自治州",
+"lng": 99.420668,
+"lat": 34.115492,
+"country": "中国",
+"admin": "",
+"alias": [
+"果洛藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "三沙市",
+"en": "",
+"short": "三沙",
+"lng": 114.273212,
+"lat": 7.750867,
+"country": "中国",
+"admin": "",
+"alias": [
+"三沙",
+"三沙市"
+],
+"source": "centroid"
+},
+{
+"name": "黄石市",
+"en": "",
+"short": "黄石",
+"lng": 115.024442,
+"lat": 29.927315,
+"country": "中国",
+"admin": "",
+"alias": [
+"黄石",
+"黄石市"
+],
+"source": "centroid"
+},
+{
+"name": "阿坝藏族羌族自治州",
+"en": "",
+"short": "阿坝藏族羌族自治州",
+"lng": 102.609085,
+"lat": 32.40012,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿坝藏族羌族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "潍坊市",
+"en": "",
+"short": "潍坊",
+"lng": 119.071216,
+"lat": 36.54636,
+"country": "中国",
+"admin": "",
+"alias": [
+"潍坊",
+"潍坊市"
+],
+"source": "centroid"
+},
+{
+"name": "天水市",
+"en": "",
+"short": "天水",
+"lng": 105.738337,
+"lat": 34.647525,
+"country": "中国",
+"admin": "",
+"alias": [
+"天水",
+"天水市"
+],
+"source": "centroid"
+},
+{
+"name": "永州市",
+"en": "",
+"short": "永州",
+"lng": 111.728198,
+"lat": 25.771575,
+"country": "中国",
+"admin": "",
+"alias": [
+"永州",
+"永州市"
+],
+"source": "centroid"
+},
+{
+"name": "巴彦淖尔市",
+"en": "",
+"short": "巴彦淖尔",
+"lng": 107.569336,
+"lat": 41.445756,
+"country": "中国",
+"admin": "",
+"alias": [
+"巴彦淖尔",
+"巴彦淖尔市"
+],
+"source": "centroid"
+},
+{
+"name": "北海市",
+"en": "",
+"short": "北海",
+"lng": 109.33311,
+"lat": 21.681857,
+"country": "中国",
+"admin": "",
+"alias": [
+"北海",
+"北海市"
+],
+"source": "centroid"
+},
+{
+"name": "平顶山市",
+"en": "",
+"short": "平顶山",
+"lng": 113.01167,
+"lat": 33.795695,
+"country": "中国",
+"admin": "",
+"alias": [
+"平顶山",
+"平顶山市"
+],
+"source": "centroid"
+},
+{
+"name": "宜春市",
+"en": "",
+"short": "宜春",
+"lng": 114.971344,
+"lat": 28.306147,
+"country": "中国",
+"admin": "",
+"alias": [
+"宜春",
+"宜春市"
+],
+"source": "centroid"
+},
+{
+"name": "台州市",
+"en": "",
+"short": "台州",
+"lng": 121.1074,
+"lat": 28.772674,
+"country": "中国",
+"admin": "",
+"alias": [
+"台州",
+"台州市"
+],
+"source": "centroid"
+},
+{
+"name": "东方市",
+"en": "",
+"short": "东方",
+"lng": 108.839047,
+"lat": 18.995046,
+"country": "中国",
+"admin": "",
+"alias": [
+"东方",
+"东方市"
+],
+"source": "centroid"
+},
+{
+"name": "延安市",
+"en": "",
+"short": "延安",
+"lng": 109.315784,
+"lat": 36.437245,
+"country": "中国",
+"admin": "",
+"alias": [
+"延安",
+"延安市"
+],
+"source": "centroid"
+},
+{
+"name": "万宁市",
+"en": "",
+"short": "万宁",
+"lng": 110.280823,
+"lat": 18.836069,
+"country": "中国",
+"admin": "",
+"alias": [
+"万宁",
+"万宁市"
+],
+"source": "centroid"
+},
+{
+"name": "文昌市",
+"en": "",
+"short": "文昌",
+"lng": 110.769572,
+"lat": 19.745714,
+"country": "中国",
+"admin": "",
+"alias": [
+"文昌",
+"文昌市"
+],
+"source": "centroid"
+},
+{
+"name": "双鸭山市",
+"en": "",
+"short": "双鸭山",
+"lng": 132.543434,
+"lat": 46.68003,
+"country": "中国",
+"admin": "",
+"alias": [
+"双鸭山",
+"双鸭山市"
+],
+"source": "centroid"
+},
+{
+"name": "临沧市",
+"en": "",
+"short": "临沧",
+"lng": 99.672233,
+"lat": 23.938789,
+"country": "中国",
+"admin": "",
+"alias": [
+"临沧",
+"临沧市"
+],
+"source": "centroid"
+},
+{
+"name": "松原市",
+"en": "",
+"short": "松原",
+"lng": 124.473424,
+"lat": 44.799944,
+"country": "中国",
+"admin": "",
+"alias": [
+"松原",
+"松原市"
+],
+"source": "centroid"
+},
+{
+"name": "随州市",
+"en": "",
+"short": "随州",
+"lng": 113.423558,
+"lat": 31.827956,
+"country": "中国",
+"admin": "",
+"alias": [
+"随州",
+"随州市"
+],
+"source": "centroid"
+},
+{
+"name": "资阳市",
+"en": "",
+"short": "资阳",
+"lng": 105.114832,
+"lat": 30.100621,
+"country": "中国",
+"admin": "",
+"alias": [
+"资阳",
+"资阳市"
+],
+"source": "centroid"
+},
+{
+"name": "银川市",
+"en": "Yinchuan",
+"short": "银川",
+"lng": 106.2309,
+"lat": 38.4872,
+"country": "中国",
+"admin": "",
+"alias": [
+"Yinchuan",
+"银川",
+"银川市"
+],
+"source": "manual"
+},
+{
+"name": "泰州市",
+"en": "",
+"short": "泰州",
+"lng": 120.057034,
+"lat": 32.571722,
+"country": "中国",
+"admin": "",
+"alias": [
+"泰州",
+"泰州市"
+],
+"source": "centroid"
+},
+{
+"name": "神农架林区",
+"en": "",
+"short": "神农架林区",
+"lng": 110.476995,
+"lat": 31.591257,
+"country": "中国",
+"admin": "",
+"alias": [
+"神农架林区"
+],
+"source": "centroid"
+},
+{
+"name": "阜新市",
+"en": "",
+"short": "阜新",
+"lng": 121.954209,
+"lat": 42.279365,
+"country": "中国",
+"admin": "",
+"alias": [
+"阜新",
+"阜新市"
+],
+"source": "centroid"
+},
+{
+"name": "琼海市",
+"en": "",
+"short": "琼海",
+"lng": 110.402751,
+"lat": 19.210853,
+"country": "中国",
+"admin": "",
+"alias": [
+"琼海",
+"琼海市"
+],
+"source": "centroid"
+},
+{
+"name": "五指山市",
+"en": "",
+"short": "五指山",
+"lng": 109.507119,
+"lat": 18.825831,
+"country": "中国",
+"admin": "",
+"alias": [
+"五指山",
+"五指山市"
+],
+"source": "centroid"
+},
+{
+"name": "信阳市",
+"en": "",
+"short": "信阳",
+"lng": 114.881512,
+"lat": 32.080707,
+"country": "中国",
+"admin": "",
+"alias": [
+"信阳",
+"信阳市"
+],
+"source": "centroid"
+},
+{
+"name": "湖州市",
+"en": "",
+"short": "湖州",
+"lng": 119.870798,
+"lat": 30.745342,
+"country": "中国",
+"admin": "",
+"alias": [
+"湖州",
+"湖州市"
+],
+"source": "centroid"
+},
+{
+"name": "黄南藏族自治州",
+"en": "",
+"short": "黄南藏族自治州",
+"lng": 101.625219,
+"lat": 35.023314,
+"country": "中国",
+"admin": "",
+"alias": [
+"黄南藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "抚州市",
+"en": "",
+"short": "抚州",
+"lng": 116.433869,
+"lat": 27.510255,
+"country": "中国",
+"admin": "",
+"alias": [
+"抚州",
+"抚州市"
+],
+"source": "centroid"
+},
+{
+"name": "清远市",
+"en": "",
+"short": "清远",
+"lng": 112.874873,
+"lat": 24.31287,
+"country": "中国",
+"admin": "",
+"alias": [
+"清远",
+"清远市"
+],
+"source": "centroid"
+},
+{
+"name": "天津市",
+"en": "Tianjin",
+"short": "天津",
+"lng": 117.201,
+"lat": 39.0842,
+"country": "中国",
+"admin": "",
+"alias": [
+"Tianjin",
+"天津",
+"天津市"
+],
+"source": "manual"
+},
+{
+"name": "嘉峪关市",
+"en": "",
+"short": "嘉峪关",
+"lng": 98.210842,
+"lat": 39.828652,
+"country": "中国",
+"admin": "",
+"alias": [
+"嘉峪关",
+"嘉峪关市"
+],
+"source": "centroid"
+},
+{
+"name": "乌兰察布市",
+"en": "",
+"short": "乌兰察布",
+"lng": 112.442978,
+"lat": 41.682915,
+"country": "中国",
+"admin": "",
+"alias": [
+"乌兰察布",
+"乌兰察布市"
+],
+"source": "centroid"
+},
+{
+"name": "阿里地区",
+"en": "",
+"short": "阿里地区",
+"lng": 82.557766,
+"lat": 33.029843,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿里地区"
+],
+"source": "centroid"
+},
+{
+"name": "连云港市",
+"en": "",
+"short": "连云港",
+"lng": 119.131409,
+"lat": 34.534594,
+"country": "中国",
+"admin": "",
+"alias": [
+"连云港",
+"连云港市"
+],
+"source": "centroid"
+},
+{
+"name": "克孜勒苏柯尔克孜自治州",
+"en": "",
+"short": "克孜勒苏柯尔克孜自治州",
+"lng": 75.944539,
+"lat": 39.655735,
+"country": "中国",
+"admin": "",
+"alias": [
+"克孜勒苏柯尔克孜自治州"
+],
+"source": "centroid"
+},
+{
+"name": "日喀则市",
+"en": "",
+"short": "日喀则",
+"lng": 86.485666,
+"lat": 29.489369,
+"country": "中国",
+"admin": "",
+"alias": [
+"日喀则",
+"日喀则市"
+],
+"source": "centroid"
+},
+{
+"name": "渭南市",
+"en": "",
+"short": "渭南",
+"lng": 109.852729,
+"lat": 34.951142,
+"country": "中国",
+"admin": "",
+"alias": [
+"渭南",
+"渭南市"
+],
+"source": "centroid"
+},
+{
+"name": "铜仁市",
+"en": "",
+"short": "铜仁",
+"lng": 108.540886,
+"lat": 27.971563,
+"country": "中国",
+"admin": "",
+"alias": [
+"铜仁",
+"铜仁市"
+],
+"source": "centroid"
+},
+{
+"name": "玉溪市",
+"en": "",
+"short": "玉溪",
+"lng": 102.20186,
+"lat": 24.139661,
+"country": "中国",
+"admin": "",
+"alias": [
+"玉溪",
+"玉溪市"
+],
+"source": "centroid"
+},
+{
+"name": "江门市",
+"en": "",
+"short": "江门",
+"lng": 112.667338,
+"lat": 22.296112,
+"country": "中国",
+"admin": "",
+"alias": [
+"江门",
+"江门市"
+],
+"source": "centroid"
+},
+{
+"name": "益阳市",
+"en": "",
+"short": "益阳",
+"lng": 111.950813,
+"lat": 28.574785,
+"country": "中国",
+"admin": "",
+"alias": [
+"益阳",
+"益阳市"
+],
+"source": "centroid"
+},
+{
+"name": "广元市",
+"en": "",
+"short": "广元",
+"lng": 105.783305,
+"lat": 32.26062,
+"country": "中国",
+"admin": "",
+"alias": [
+"广元",
+"广元市"
+],
+"source": "centroid"
+},
+{
+"name": "芜湖市",
+"en": "",
+"short": "芜湖",
+"lng": 118.13437,
+"lat": 31.162767,
+"country": "中国",
+"admin": "",
+"alias": [
+"芜湖",
+"芜湖市"
+],
+"source": "centroid"
+},
+{
+"name": "塔城地区",
+"en": "",
+"short": "塔城地区",
+"lng": 84.821807,
+"lat": 45.61311,
+"country": "中国",
+"admin": "",
+"alias": [
+"塔城地区"
+],
+"source": "centroid"
+},
+{
+"name": "嘉兴市",
+"en": "",
+"short": "嘉兴",
+"lng": 120.7555,
+"lat": 30.7461,
+"country": "中国",
+"admin": "",
+"alias": [
+"嘉兴",
+"嘉兴市"
+],
+"source": "manual"
+},
+{
+"name": "西宁市",
+"en": "Xining",
+"short": "西宁",
+"lng": 101.7782,
+"lat": 36.6171,
+"country": "中国",
+"admin": "",
+"alias": [
+"Xining",
+"西宁",
+"西宁市"
+],
+"source": "manual"
+},
+{
+"name": "上饶市",
+"en": "",
+"short": "上饶",
+"lng": 117.471885,
+"lat": 28.773918,
+"country": "中国",
+"admin": "",
+"alias": [
+"上饶",
+"上饶市"
+],
+"source": "centroid"
+},
+{
+"name": "东莞市",
+"en": "Dongguan",
+"short": "东莞",
+"lng": 113.7518,
+"lat": 23.0209,
+"country": "中国",
+"admin": "",
+"alias": [
+"Dongguan",
+"东莞",
+"东莞市"
+],
+"source": "manual"
+},
+{
+"name": "南通市",
+"en": "",
+"short": "南通",
+"lng": 121.023299,
+"lat": 32.184176,
+"country": "中国",
+"admin": "",
+"alias": [
+"南通",
+"南通市"
+],
+"source": "centroid"
+},
+{
+"name": "辽阳市",
+"en": "",
+"short": "辽阳",
+"lng": 123.246152,
+"lat": 41.180681,
+"country": "中国",
+"admin": "",
+"alias": [
+"辽阳",
+"辽阳市"
+],
+"source": "centroid"
+},
+{
+"name": "巴中市",
+"en": "",
+"short": "巴中",
+"lng": 107.037758,
+"lat": 32.015559,
+"country": "中国",
+"admin": "",
+"alias": [
+"巴中",
+"巴中市"
+],
+"source": "centroid"
+},
+{
+"name": "六安市",
+"en": "",
+"short": "六安",
+"lng": 116.22889,
+"lat": 31.661119,
+"country": "中国",
+"admin": "",
+"alias": [
+"六安",
+"六安市"
+],
+"source": "centroid"
+},
+{
+"name": "金昌市",
+"en": "",
+"short": "金昌",
+"lng": 102.047142,
+"lat": 38.432604,
+"country": "中国",
+"admin": "",
+"alias": [
+"金昌",
+"金昌市"
+],
+"source": "centroid"
+},
+{
+"name": "廊坊市",
+"en": "",
+"short": "廊坊",
+"lng": 116.532975,
+"lat": 39.108187,
+"country": "中国",
+"admin": "",
+"alias": [
+"廊坊",
+"廊坊市"
+],
+"source": "centroid"
+},
+{
+"name": "拉萨市",
+"en": "Lhasa",
+"short": "拉萨",
+"lng": 91.1409,
+"lat": 29.6456,
+"country": "中国",
+"admin": "",
+"alias": [
+"Lhasa",
+"拉萨",
+"拉萨市"
+],
+"source": "manual"
+},
+{
+"name": "喀什地区",
+"en": "",
+"short": "喀什地区",
+"lng": 77.220639,
+"lat": 38.157323,
+"country": "中国",
+"admin": "",
+"alias": [
+"喀什地区"
+],
+"source": "centroid"
+},
+{
+"name": "阿勒泰地区",
+"en": "",
+"short": "阿勒泰地区",
+"lng": 88.401932,
+"lat": 46.908656,
+"country": "中国",
+"admin": "",
+"alias": [
+"阿勒泰地区"
+],
+"source": "centroid"
+},
+{
+"name": "毕节市",
+"en": "",
+"short": "毕节",
+"lng": 105.211829,
+"lat": 27.066187,
+"country": "中国",
+"admin": "",
+"alias": [
+"毕节",
+"毕节市"
+],
+"source": "centroid"
+},
+{
+"name": "福州市",
+"en": "Fuzhou",
+"short": "福州",
+"lng": 119.2965,
+"lat": 26.0745,
+"country": "中国",
+"admin": "",
+"alias": [
+"Fuzhou",
+"福州",
+"福州市"
+],
+"source": "manual"
+},
+{
+"name": "咸阳市",
+"en": "",
+"short": "咸阳",
+"lng": 108.390401,
+"lat": 34.78719,
+"country": "中国",
+"admin": "",
+"alias": [
+"咸阳",
+"咸阳市"
+],
+"source": "centroid"
+},
+{
+"name": "文山壮族苗族自治州",
+"en": "",
+"short": "文山壮族苗族自治州",
+"lng": 104.715483,
+"lat": 23.690163,
+"country": "中国",
+"admin": "",
+"alias": [
+"文山壮族苗族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "湛江市",
+"en": "",
+"short": "湛江",
+"lng": 110.15745,
+"lat": 21.087845,
+"country": "中国",
+"admin": "",
+"alias": [
+"湛江",
+"湛江市"
+],
+"source": "centroid"
+},
+{
+"name": "曲靖市",
+"en": "",
+"short": "曲靖",
+"lng": 103.937652,
+"lat": 25.701962,
+"country": "中国",
+"admin": "",
+"alias": [
+"曲靖",
+"曲靖市"
+],
+"source": "centroid"
+},
+{
+"name": "蚌埠市",
+"en": "",
+"short": "蚌埠",
+"lng": 117.325119,
+"lat": 33.108489,
+"country": "中国",
+"admin": "",
+"alias": [
+"蚌埠",
+"蚌埠市"
+],
+"source": "centroid"
+},
+{
+"name": "绵阳市",
+"en": "",
+"short": "绵阳",
+"lng": 104.70341,
+"lat": 31.848539,
+"country": "中国",
+"admin": "",
+"alias": [
+"绵阳",
+"绵阳市"
+],
+"source": "centroid"
+},
+{
+"name": "温州市",
+"en": "Wenzhou",
+"short": "温州",
+"lng": 120.6994,
+"lat": 27.9944,
+"country": "中国",
+"admin": "",
+"alias": [
+"Wenzhou",
+"温州",
+"温州市"
+],
+"source": "manual"
+},
+{
+"name": "苏州市",
+"en": "Suzhou",
+"short": "苏州",
+"lng": 120.5853,
+"lat": 31.2989,
+"country": "中国",
+"admin": "",
+"alias": [
+"Suzhou",
+"苏州",
+"苏州市"
+],
+"source": "manual"
+},
+{
+"name": "阜阳市",
+"en": "",
+"short": "阜阳",
+"lng": 115.702056,
+"lat": 32.917423,
+"country": "中国",
+"admin": "",
+"alias": [
+"阜阳",
+"阜阳市"
+],
+"source": "centroid"
+},
+{
+"name": "林芝市",
+"en": "",
+"short": "林芝",
+"lng": 95.241566,
+"lat": 29.194878,
+"country": "中国",
+"admin": "",
+"alias": [
+"林芝",
+"林芝市"
+],
+"source": "centroid"
+},
+{
+"name": "衡水市",
+"en": "",
+"short": "衡水",
+"lng": 115.824261,
+"lat": 37.761596,
+"country": "中国",
+"admin": "",
+"alias": [
+"衡水",
+"衡水市"
+],
+"source": "centroid"
+},
+{
+"name": "许昌市",
+"en": "",
+"short": "许昌",
+"lng": 113.709708,
+"lat": 34.07279,
+"country": "中国",
+"admin": "",
+"alias": [
+"许昌",
+"许昌市"
+],
+"source": "centroid"
+},
+{
+"name": "佳木斯市",
+"en": "",
+"short": "佳木斯",
+"lng": 132.261004,
+"lat": 47.267306,
+"country": "中国",
+"admin": "",
+"alias": [
+"佳木斯",
+"佳木斯市"
+],
+"source": "centroid"
+},
+{
+"name": "宝鸡市",
+"en": "",
+"short": "宝鸡",
+"lng": 107.200928,
+"lat": 34.379159,
+"country": "中国",
+"admin": "",
+"alias": [
+"宝鸡",
+"宝鸡市"
+],
+"source": "centroid"
+},
+{
+"name": "昭通市",
+"en": "",
+"short": "昭通",
+"lng": 104.000528,
+"lat": 27.65288,
+"country": "中国",
+"admin": "",
+"alias": [
+"昭通",
+"昭通市"
+],
+"source": "centroid"
+},
+{
+"name": "大理白族自治州",
+"en": "",
+"short": "大理白族自治州",
+"lng": 100.039018,
+"lat": 25.72812,
+"country": "中国",
+"admin": "",
+"alias": [
+"大理白族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "定西市",
+"en": "",
+"short": "定西",
+"lng": 104.452733,
+"lat": 35.119717,
+"country": "中国",
+"admin": "",
+"alias": [
+"定西",
+"定西市"
+],
+"source": "centroid"
+},
+{
+"name": "茂名市",
+"en": "",
+"short": "茂名",
+"lng": 110.952036,
+"lat": 22.012971,
+"country": "中国",
+"admin": "",
+"alias": [
+"茂名",
+"茂名市"
+],
+"source": "centroid"
+},
+{
+"name": "伊犁哈萨克自治州",
+"en": "",
+"short": "伊犁哈萨克自治州",
+"lng": 82.075495,
+"lat": 43.433067,
+"country": "中国",
+"admin": "",
+"alias": [
+"伊犁哈萨克自治州"
+],
+"source": "centroid"
+},
+{
+"name": "宁波市",
+"en": "Ningbo",
+"short": "宁波",
+"lng": 121.5503,
+"lat": 29.8749,
+"country": "中国",
+"admin": "",
+"alias": [
+"Ningbo",
+"宁波",
+"宁波市"
+],
+"source": "manual"
+},
+{
+"name": "兰州市",
+"en": "Lanzhou",
+"short": "兰州",
+"lng": 103.8343,
+"lat": 36.0611,
+"country": "中国",
+"admin": "",
+"alias": [
+"Lanzhou",
+"兰州",
+"兰州市"
+],
+"source": "manual"
+},
+{
+"name": "临汾市",
+"en": "",
+"short": "临汾",
+"lng": 111.37763,
+"lat": 36.226687,
+"country": "中国",
+"admin": "",
+"alias": [
+"临汾",
+"临汾市"
+],
+"source": "centroid"
+},
+{
+"name": "常州市",
+"en": "",
+"short": "常州",
+"lng": 119.637645,
+"lat": 31.626257,
+"country": "中国",
+"admin": "",
+"alias": [
+"常州",
+"常州市"
+],
+"source": "centroid"
+},
+{
+"name": "宿州市",
+"en": "",
+"short": "宿州",
+"lng": 117.209424,
+"lat": 33.860238,
+"country": "中国",
+"admin": "",
+"alias": [
+"宿州",
+"宿州市"
+],
+"source": "centroid"
+},
+{
+"name": "潮州市",
+"en": "",
+"short": "潮州",
+"lng": 116.769014,
+"lat": 23.800327,
+"country": "中国",
+"admin": "",
+"alias": [
+"潮州",
+"潮州市"
+],
+"source": "centroid"
+},
+{
+"name": "昌都市",
+"en": "",
+"short": "昌都",
+"lng": 97.038515,
+"lat": 30.774695,
+"country": "中国",
+"admin": "",
+"alias": [
+"昌都",
+"昌都市"
+],
+"source": "centroid"
+},
+{
+"name": "玉林市",
+"en": "",
+"short": "玉林",
+"lng": 110.181609,
+"lat": 22.441116,
+"country": "中国",
+"admin": "",
+"alias": [
+"玉林",
+"玉林市"
+],
+"source": "centroid"
+},
+{
+"name": "海北藏族自治州",
+"en": "",
+"short": "海北藏族自治州",
+"lng": 100.30259,
+"lat": 37.758527,
+"country": "中国",
+"admin": "",
+"alias": [
+"海北藏族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "漯河市",
+"en": "",
+"short": "漯河",
+"lng": 113.899464,
+"lat": 33.655709,
+"country": "中国",
+"admin": "",
+"alias": [
+"漯河",
+"漯河市"
+],
+"source": "centroid"
+},
+{
+"name": "七台河市",
+"en": "",
+"short": "七台河",
+"lng": 130.97345,
+"lat": 45.91157,
+"country": "中国",
+"admin": "",
+"alias": [
+"七台河",
+"七台河市"
+],
+"source": "centroid"
+},
+{
+"name": "西双版纳傣族自治州",
+"en": "",
+"short": "西双版纳傣族自治州",
+"lng": 100.943604,
+"lat": 21.931608,
+"country": "中国",
+"admin": "",
+"alias": [
+"西双版纳傣族自治州"
+],
+"source": "centroid"
+},
+{
+"name": "陇南市",
+"en": "",
+"short": "陇南",
+"lng": 105.222364,
+"lat": 33.595669,
+"country": "中国",
+"admin": "",
+"alias": [
+"陇南",
+"陇南市"
+],
+"source": "centroid"
+},
+{
+"name": "保山市",
+"en": "",
+"short": "保山",
+"lng": 98.971204,
+"lat": 24.976527,
+"country": "中国",
+"admin": "",
+"alias": [
+"保山",
+"保山市"
+],
+"source": "centroid"
+},
+{
+"name": "遂宁市",
+"en": "",
+"short": "遂宁",
+"lng": 105.4719,
+"lat": 30.631759,
+"country": "中国",
+"admin": "",
+"alias": [
+"遂宁",
+"遂宁市"
+],
+"source": "centroid"
+},
+{
+"name": "合肥市",
+"en": "Hefei",
+"short": "合肥",
+"lng": 117.2272,
+"lat": 31.8206,
+"country": "中国",
+"admin": "",
+"alias": [
+"Hefei",
+"合肥",
+"合肥市"
+],
+"source": "manual"
+},
+{
+"name": "铜川市",
+"en": "",
+"short": "铜川",
+"lng": 109.032382,
+"lat": 35.195724,
+"country": "中国",
+"admin": "",
+"alias": [
+"铜川",
+"铜川市"
+],
+"source": "centroid"
+},
+{
+"name": "台北市",
+"en": "Taipei",
+"short": "台北",
+"lng": 121.5654,
+"lat": 25.033,
+"country": "中国",
+"admin": "",
+"alias": [
+"Taipei",
+"台北",
+"台北市"
+],
+"source": "manual"
+},
+{
+"name": "香港市",
+"en": "",
+"short": "香港",
+"lng": 114.286182,
+"lat": 22.409538,
+"country": "中国",
+"admin": "",
+"alias": [
+"香港",
+"香港市"
+],
+"source": "seat"
+},
+{
+"name": "澳门市",
+"en": "",
+"short": "澳门",
+"lng": 113.687832,
+"lat": 22.319309,
+"country": "中国",
+"admin": "",
+"alias": [
+"澳门",
+"澳门市"
+],
+"source": "seat"
+},
+{
+"name": "高雄市",
+"en": "Kaohsiung",
+"short": "高雄",
+"lng": 120.3014,
+"lat": 22.6273,
+"country": "中国",
+"admin": "",
+"alias": [
+"Kaohsiung",
+"高雄",
+"高雄市"
+],
+"source": "manual"
+},
+{
+"name": "台中市",
+"en": "Taichung",
+"short": "台中",
+"lng": 120.6736,
+"lat": 24.1477,
+"country": "中国",
+"admin": "",
+"alias": [
+"Taichung",
+"台中",
+"台中市"
+],
+"source": "manual"
+},
+{
+"name": "东京",
+"en": "Tokyo",
+"short": "东京",
+"lng": 139.6917,
+"lat": 35.6895,
+"country": "日本",
+"admin": "",
+"alias": [
+"Tokyo",
+"东京"
+],
+"source": "builtin"
+},
+{
+"name": "大阪",
+"en": "Osaka",
+"short": "大阪",
+"lng": 135.5023,
+"lat": 34.6937,
+"country": "日本",
+"admin": "",
+"alias": [
+"Osaka",
+"大阪"
+],
+"source": "builtin"
+},
+{
+"name": "京都",
+"en": "Kyoto",
+"short": "京都",
+"lng": 135.7681,
+"lat": 35.0116,
+"country": "日本",
+"admin": "",
+"alias": [
+"Kyoto",
+"京都"
+],
+"source": "builtin"
+},
+{
+"name": "首尔",
+"en": "Seoul",
+"short": "首尔",
+"lng": 126.978,
+"lat": 37.5665,
+"country": "韩国",
+"admin": "",
+"alias": [
+"Seoul",
+"首尔"
+],
+"source": "builtin"
+},
+{
+"name": "新加坡",
+"en": "Singapore",
+"short": "新加坡",
+"lng": 103.8198,
+"lat": 1.3521,
+"country": "新加坡",
+"admin": "",
+"alias": [
+"Singapore",
+"新加坡"
+],
+"source": "builtin"
+},
+{
+"name": "曼谷",
+"en": "Bangkok",
+"short": "曼谷",
+"lng": 100.5018,
+"lat": 13.7563,
+"country": "泰国",
+"admin": "",
+"alias": [
+"Bangkok",
+"曼谷"
+],
+"source": "builtin"
+},
+{
+"name": "吉隆坡",
+"en": "Kuala Lumpur",
+"short": "吉隆坡",
+"lng": 101.6869,
+"lat": 3.139,
+"country": "马来西亚",
+"admin": "",
+"alias": [
+"Kuala Lumpur",
+"吉隆坡"
+],
+"source": "builtin"
+},
+{
+"name": "雅加达",
+"en": "Jakarta",
+"short": "雅加达",
+"lng": 106.8456,
+"lat": -6.2088,
+"country": "印度尼西亚",
+"admin": "",
+"alias": [
+"Jakarta",
+"雅加达"
+],
+"source": "builtin"
+},
+{
+"name": "马尼拉",
+"en": "Manila",
+"short": "马尼拉",
+"lng": 120.9842,
+"lat": 14.5995,
+"country": "菲律宾",
+"admin": "",
+"alias": [
+"Manila",
+"马尼拉"
+],
+"source": "builtin"
+},
+{
+"name": "河内",
+"en": "Hanoi",
+"short": "河内",
+"lng": 105.8342,
+"lat": 21.0278,
+"country": "越南",
+"admin": "",
+"alias": [
+"Hanoi",
+"河内"
+],
+"source": "builtin"
+},
+{
+"name": "胡志明市",
+"en": "Ho Chi Minh City",
+"short": "胡志明市",
+"lng": 106.6297,
+"lat": 10.8231,
+"country": "越南",
+"admin": "",
+"alias": [
+"Ho Chi Minh City",
+"胡志明市"
+],
+"source": "builtin"
+},
+{
+"name": "金边",
+"en": "Phnom Penh",
+"short": "金边",
+"lng": 104.9282,
+"lat": 11.5564,
+"country": "柬埔寨",
+"admin": "",
+"alias": [
+"Phnom Penh",
+"金边"
+],
+"source": "builtin"
+},
+{
+"name": "新德里",
+"en": "New Delhi",
+"short": "新德里",
+"lng": 77.209,
+"lat": 28.6139,
+"country": "印度",
+"admin": "",
+"alias": [
+"New Delhi",
+"新德里"
+],
+"source": "builtin"
+},
+{
+"name": "孟买",
+"en": "Mumbai",
+"short": "孟买",
+"lng": 72.8777,
+"lat": 19.076,
+"country": "印度",
+"admin": "",
+"alias": [
+"Mumbai",
+"孟买"
+],
+"source": "builtin"
+},
+{
+"name": "迪拜",
+"en": "Dubai",
+"short": "迪拜",
+"lng": 55.2708,
+"lat": 25.2048,
+"country": "阿联酋",
+"admin": "",
+"alias": [
+"Dubai",
+"迪拜"
+],
+"source": "builtin"
+},
+{
+"name": "伊斯坦布尔",
+"en": "Istanbul",
+"short": "伊斯坦布尔",
+"lng": 28.9784,
+"lat": 41.0082,
+"country": "土耳其",
+"admin": "",
+"alias": [
+"Istanbul",
+"伊斯坦布尔"
+],
+"source": "builtin"
+},
+{
+"name": "莫斯科",
+"en": "Moscow",
+"short": "莫斯科",
+"lng": 37.6173,
+"lat": 55.7558,
+"country": "俄罗斯",
+"admin": "",
+"alias": [
+"Moscow",
+"莫斯科"
+],
+"source": "builtin"
+},
+{
+"name": "圣彼得堡",
+"en": "Saint Petersburg",
+"short": "圣彼得堡",
+"lng": 30.3351,
+"lat": 59.9343,
+"country": "俄罗斯",
+"admin": "",
+"alias": [
+"Saint Petersburg",
+"圣彼得堡"
+],
+"source": "builtin"
+},
+{
+"name": "伦敦",
+"en": "London",
+"short": "伦敦",
+"lng": -0.1276,
+"lat": 51.5072,
+"country": "英国",
+"admin": "",
+"alias": [
+"London",
+"伦敦"
+],
+"source": "builtin"
+},
+{
+"name": "巴黎",
+"en": "Paris",
+"short": "巴黎",
+"lng": 2.3522,
+"lat": 48.8566,
+"country": "法国",
+"admin": "",
+"alias": [
+"Paris",
+"巴黎"
+],
+"source": "builtin"
+},
+{
+"name": "柏林",
+"en": "Berlin",
+"short": "柏林",
+"lng": 13.405,
+"lat": 52.52,
+"country": "德国",
+"admin": "",
+"alias": [
+"Berlin",
+"柏林"
+],
+"source": "builtin"
+},
+{
+"name": "慕尼黑",
+"en": "Munich",
+"short": "慕尼黑",
+"lng": 11.582,
+"lat": 48.1351,
+"country": "德国",
+"admin": "",
+"alias": [
+"Munich",
+"慕尼黑"
+],
+"source": "builtin"
+},
+{
+"name": "罗马",
+"en": "Rome",
+"short": "罗马",
+"lng": 12.4964,
+"lat": 41.9028,
+"country": "意大利",
+"admin": "",
+"alias": [
+"Rome",
+"罗马"
+],
+"source": "builtin"
+},
+{
+"name": "米兰",
+"en": "Milan",
+"short": "米兰",
+"lng": 9.19,
+"lat": 45.4642,
+"country": "意大利",
+"admin": "",
+"alias": [
+"Milan",
+"米兰"
+],
+"source": "builtin"
+},
+{
+"name": "威尼斯",
+"en": "Venice",
+"short": "威尼斯",
+"lng": 12.3155,
+"lat": 45.4408,
+"country": "意大利",
+"admin": "",
+"alias": [
+"Venice",
+"威尼斯"
+],
+"source": "builtin"
+},
+{
+"name": "巴塞罗那",
+"en": "Barcelona",
+"short": "巴塞罗那",
+"lng": 2.1734,
+"lat": 41.3851,
+"country": "西班牙",
+"admin": "",
+"alias": [
+"Barcelona",
+"巴塞罗那"
+],
+"source": "builtin"
+},
+{
+"name": "马德里",
+"en": "Madrid",
+"short": "马德里",
+"lng": -3.7038,
+"lat": 40.4168,
+"country": "西班牙",
+"admin": "",
+"alias": [
+"Madrid",
+"马德里"
+],
+"source": "builtin"
+},
+{
+"name": "里斯本",
+"en": "Lisbon",
+"short": "里斯本",
+"lng": -9.1393,
+"lat": 38.7223,
+"country": "葡萄牙",
+"admin": "",
+"alias": [
+"Lisbon",
+"里斯本"
+],
+"source": "builtin"
+},
+{
+"name": "阿姆斯特丹",
+"en": "Amsterdam",
+"short": "阿姆斯特丹",
+"lng": 4.9041,
+"lat": 52.3676,
+"country": "荷兰",
+"admin": "",
+"alias": [
+"Amsterdam",
+"阿姆斯特丹"
+],
+"source": "builtin"
+},
+{
+"name": "布鲁塞尔",
+"en": "Brussels",
+"short": "布鲁塞尔",
+"lng": 4.3517,
+"lat": 50.8503,
+"country": "比利时",
+"admin": "",
+"alias": [
+"Brussels",
+"布鲁塞尔"
+],
+"source": "builtin"
+},
+{
+"name": "维也纳",
+"en": "Vienna",
+"short": "维也纳",
+"lng": 16.3738,
+"lat": 48.2082,
+"country": "奥地利",
+"admin": "",
+"alias": [
+"Vienna",
+"维也纳"
+],
+"source": "builtin"
+},
+{
+"name": "布拉格",
+"en": "Prague",
+"short": "布拉格",
+"lng": 14.4378,
+"lat": 50.0755,
+"country": "捷克",
+"admin": "",
+"alias": [
+"Prague",
+"布拉格"
+],
+"source": "builtin"
+},
+{
+"name": "布达佩斯",
+"en": "Budapest",
+"short": "布达佩斯",
+"lng": 19.0402,
+"lat": 47.4979,
+"country": "匈牙利",
+"admin": "",
+"alias": [
+"Budapest",
+"布达佩斯"
+],
+"source": "builtin"
+},
+{
+"name": "雅典",
+"en": "Athens",
+"short": "雅典",
+"lng": 23.7275,
+"lat": 37.9838,
+"country": "希腊",
+"admin": "",
+"alias": [
+"Athens",
+"雅典"
+],
+"source": "builtin"
+},
+{
+"name": "苏黎世",
+"en": "Zurich",
+"short": "苏黎世",
+"lng": 8.5417,
+"lat": 47.3769,
+"country": "瑞士",
+"admin": "",
+"alias": [
+"Zurich",
+"苏黎世"
+],
+"source": "builtin"
+},
+{
+"name": "哥本哈根",
+"en": "Copenhagen",
+"short": "哥本哈根",
+"lng": 12.5683,
+"lat": 55.6761,
+"country": "丹麦",
+"admin": "",
+"alias": [
+"Copenhagen",
+"哥本哈根"
+],
+"source": "builtin"
+},
+{
+"name": "斯德哥尔摩",
+"en": "Stockholm",
+"short": "斯德哥尔摩",
+"lng": 18.0686,
+"lat": 59.3293,
+"country": "瑞典",
+"admin": "",
+"alias": [
+"Stockholm",
+"斯德哥尔摩"
+],
+"source": "builtin"
+},
+{
+"name": "奥斯陆",
+"en": "Oslo",
+"short": "奥斯陆",
+"lng": 10.7522,
+"lat": 59.9139,
+"country": "挪威",
+"admin": "",
+"alias": [
+"Oslo",
+"奥斯陆"
+],
+"source": "builtin"
+},
+{
+"name": "赫尔辛基",
+"en": "Helsinki",
+"short": "赫尔辛基",
+"lng": 24.9384,
+"lat": 60.1699,
+"country": "芬兰",
+"admin": "",
+"alias": [
+"Helsinki",
+"赫尔辛基"
+],
+"source": "builtin"
+},
+{
+"name": "纽约",
+"en": "New York",
+"short": "纽约",
+"lng": -74.006,
+"lat": 40.7128,
+"country": "美国",
+"admin": "",
+"alias": [
+"New York",
+"纽约"
+],
+"source": "builtin"
+},
+{
+"name": "旧金山",
+"en": "San Francisco",
+"short": "旧金山",
+"lng": -122.4194,
+"lat": 37.7749,
+"country": "美国",
+"admin": "",
+"alias": [
+"San Francisco",
+"旧金山"
+],
+"source": "builtin"
+},
+{
+"name": "洛杉矶",
+"en": "Los Angeles",
+"short": "洛杉矶",
+"lng": -118.2437,
+"lat": 34.0522,
+"country": "美国",
+"admin": "",
+"alias": [
+"Los Angeles",
+"洛杉矶"
+],
+"source": "builtin"
+},
+{
+"name": "芝加哥",
+"en": "Chicago",
+"short": "芝加哥",
+"lng": -87.6298,
+"lat": 41.8781,
+"country": "美国",
+"admin": "",
+"alias": [
+"Chicago",
+"芝加哥"
+],
+"source": "builtin"
+},
+{
+"name": "西雅图",
+"en": "Seattle",
+"short": "西雅图",
+"lng": -122.3321,
+"lat": 47.6062,
+"country": "美国",
+"admin": "",
+"alias": [
+"Seattle",
+"西雅图"
+],
+"source": "builtin"
+},
+{
+"name": "波士顿",
+"en": "Boston",
+"short": "波士顿",
+"lng": -71.0589,
+"lat": 42.3601,
+"country": "美国",
+"admin": "",
+"alias": [
+"Boston",
+"波士顿"
+],
+"source": "builtin"
+},
+{
+"name": "华盛顿",
+"en": "Washington",
+"short": "华盛顿",
+"lng": -77.0369,
+"lat": 38.9072,
+"country": "美国",
+"admin": "",
+"alias": [
+"Washington",
+"华盛顿"
+],
+"source": "builtin"
+},
+{
+"name": "迈阿密",
+"en": "Miami",
+"short": "迈阿密",
+"lng": -80.1918,
+"lat": 25.7617,
+"country": "美国",
+"admin": "",
+"alias": [
+"Miami",
+"迈阿密"
+],
+"source": "builtin"
+},
+{
+"name": "多伦多",
+"en": "Toronto",
+"short": "多伦多",
+"lng": -79.3832,
+"lat": 43.6532,
+"country": "加拿大",
+"admin": "",
+"alias": [
+"Toronto",
+"多伦多"
+],
+"source": "builtin"
+},
+{
+"name": "温哥华",
+"en": "Vancouver",
+"short": "温哥华",
+"lng": -123.1207,
+"lat": 49.2827,
+"country": "加拿大",
+"admin": "",
+"alias": [
+"Vancouver",
+"温哥华"
+],
+"source": "builtin"
+},
+{
+"name": "蒙特利尔",
+"en": "Montreal",
+"short": "蒙特利尔",
+"lng": -73.5673,
+"lat": 45.5017,
+"country": "加拿大",
+"admin": "",
+"alias": [
+"Montreal",
+"蒙特利尔"
+],
+"source": "builtin"
+},
+{
+"name": "墨西哥城",
+"en": "Mexico City",
+"short": "墨西哥城",
+"lng": -99.1332,
+"lat": 19.4326,
+"country": "墨西哥",
+"admin": "",
+"alias": [
+"Mexico City",
+"墨西哥城"
+],
+"source": "builtin"
+},
+{
+"name": "圣保罗",
+"en": "Sao Paulo",
+"short": "圣保罗",
+"lng": -46.6333,
+"lat": -23.5505,
+"country": "巴西",
+"admin": "",
+"alias": [
+"Sao Paulo",
+"圣保罗"
+],
+"source": "builtin"
+},
+{
+"name": "里约热内卢",
+"en": "Rio de Janeiro",
+"short": "里约热内卢",
+"lng": -43.1729,
+"lat": -22.9068,
+"country": "巴西",
+"admin": "",
+"alias": [
+"Rio de Janeiro",
+"里约热内卢"
+],
+"source": "builtin"
+},
+{
+"name": "布宜诺斯艾利斯",
+"en": "Buenos Aires",
+"short": "布宜诺斯艾利斯",
+"lng": -58.3816,
+"lat": -34.6037,
+"country": "阿根廷",
+"admin": "",
+"alias": [
+"Buenos Aires",
+"布宜诺斯艾利斯"
+],
+"source": "builtin"
+},
+{
+"name": "圣地亚哥",
+"en": "Santiago",
+"short": "圣地亚哥",
+"lng": -70.6693,
+"lat": -33.4489,
+"country": "智利",
+"admin": "",
+"alias": [
+"Santiago",
+"圣地亚哥"
+],
+"source": "builtin"
+},
+{
+"name": "利马",
+"en": "Lima",
+"short": "利马",
+"lng": -77.0428,
+"lat": -12.0464,
+"country": "秘鲁",
+"admin": "",
+"alias": [
+"Lima",
+"利马"
+],
+"source": "builtin"
+},
+{
+"name": "开罗",
+"en": "Cairo",
+"short": "开罗",
+"lng": 31.2357,
+"lat": 30.0444,
+"country": "埃及",
+"admin": "",
+"alias": [
+"Cairo",
+"开罗"
+],
+"source": "builtin"
+},
+{
+"name": "开普敦",
+"en": "Cape Town",
+"short": "开普敦",
+"lng": 18.4241,
+"lat": -33.9249,
+"country": "南非",
+"admin": "",
+"alias": [
+"Cape Town",
+"开普敦"
+],
+"source": "builtin"
+},
+{
+"name": "内罗毕",
+"en": "Nairobi",
+"short": "内罗毕",
+"lng": 36.8219,
+"lat": -1.2921,
+"country": "肯尼亚",
+"admin": "",
+"alias": [
+"Nairobi",
+"内罗毕"
+],
+"source": "builtin"
+},
+{
+"name": "马拉喀什",
+"en": "Marrakech",
+"short": "马拉喀什",
+"lng": -7.9811,
+"lat": 31.6295,
+"country": "摩洛哥",
+"admin": "",
+"alias": [
+"Marrakech",
+"马拉喀什"
+],
+"source": "builtin"
+},
+{
+"name": "悉尼",
+"en": "Sydney",
+"short": "悉尼",
+"lng": 151.2093,
+"lat": -33.8688,
+"country": "澳大利亚",
+"admin": "",
+"alias": [
+"Sydney",
+"悉尼"
+],
+"source": "builtin"
+},
+{
+"name": "墨尔本",
+"en": "Melbourne",
+"short": "墨尔本",
+"lng": 144.9631,
+"lat": -37.8136,
+"country": "澳大利亚",
+"admin": "",
+"alias": [
+"Melbourne",
+"墨尔本"
+],
+"source": "builtin"
+},
+{
+"name": "奥克兰",
+"en": "Auckland",
+"short": "奥克兰",
+"lng": 174.7633,
+"lat": -36.8485,
+"country": "新西兰",
+"admin": "",
+"alias": [
+"Auckland",
+"奥克兰"
+],
+"source": "builtin"
+}
+]
