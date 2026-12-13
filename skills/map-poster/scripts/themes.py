@@ -180,7 +180,8 @@ THEMES = {
         "street_fill_grid_m": 500,
         # 默认只画街区（公园/园区/建成区这一级），建筑层留作可选叠加
         "buildings": False,
-        "min_lw": 0.45,
+        # 街区默认细线：路网是街区分隔而不是主体，配合 road_boost 0.6
+        "min_lw": 0.14,
         "road_motorway": "#FFFFFF", "road_trunk": "#FFFFFF", "road_primary": "#FFFFFF",
         "road_secondary": "#FFFFFF", "road_tertiary": "#FFFFFF",
         "road_residential": "#FFFFFF", "road_service": "#FFFFFF",

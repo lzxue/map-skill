@@ -114,7 +114,7 @@ python3 poster.py --city 北京 --theme blocks --style block \
 | `street_fill` | True | 按路网围合街区填色 |
 | `street_fill_kinds` | motorway…service | 参与围合的道路；少一类街区就更大 |
 | `street_fill_grid_m` | 500 | 街区块取色网格（米），越大同色成片越大 |
-| `min_lw` | 0.45 | 细路网最小线宽；太小在缩略图里会糊成灰边，色块发灰 |
+| `min_lw` | 0.14 | 细路网最小线宽；默认配合 `--road-boost 0.6`，路网只做街区分隔 |
 | `block_road_scale` | 1.0 | 街区模式下道路线宽系数 |
 
 ## 彩色街区 11 套变体

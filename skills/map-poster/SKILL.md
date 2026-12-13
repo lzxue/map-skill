@@ -93,20 +93,21 @@ python3 poster.py --city 成都 --theme mp_humble --preview
 | `--radius` / `-r` | 覆盖半径（米），默认 5000 |
 | `--style` | `poster`（默认）/ `block` |
 | `--theme` / `-t` | 配色主题，默认 `mp_modern` |
-| `--size` | `a4p`（默认）/`a4l`/`a3p`/`a2p`/`square`/`phone`/`4k`/`hd`/`ig`/`wechat`，也可写 `8x10`（英寸） |
+| `--size` | `a4p`（默认）/`a4l`/`a3p`/`a2p`/`square`/`phone`/`phone19`/`phone20`/`4k`/`hd`/`ig`/`wechat`，也可写 `8x10`（英寸）。`phone19` = 1179×2556（iPhone 19.5:9），`phone20` = 1440×3200（Android 20:9），均按 300DPI 出图 |
 | `--width` `--height` | 自定义英寸尺寸，覆盖 `--size` |
 | `--dpi` | 默认 300（打印级），屏幕看可给 150 |
 | `--shape` | `rect`（默认）/ `circle` |
 | `--title` `--subtitle` `--note` | 覆盖主标题 / 副标题 / 第三行小字 |
 | `--no-text` | 只要地图，不要文字版式 |
 | `--text-ratio` | 底部文字区占比，默认 0.14；`0` 为满幅 |
+| `--text-lift` | 文字块整体上移的页面高度比例（0–0.3），手机壁纸用来避开底部 Dock；默认 0 |
 | `--labels` | 地名标注 `off`（默认，画面只有路网）/`on` |
 | `--buildings` | 建筑层 `auto`（默认，随风格）/`on`/`off` |
 | `--fade` | 上下渐变淡出 `on`（默认）/`off` |
 | `--bleed` | 地图满幅铺到纸边、文字压在透明渐变上 `on`（默认）/`off`（切出独立纯色文字区） |
 | `--paper` `--ink` `--accent` `--road` `--water` | 单独覆盖某个颜色 |
-| `--road-boost` `--text-scale` | 线宽 / 字号整体系数 |
-| `--min-lw` | 最细路网线宽（pt），默认 0.22；大幅面打印可提到 0.34 |
+| `--road-boost` `--text-scale` | 线宽 / 字号整体系数；线宽默认 `poster` 1.0、`block` 0.6 |
+| `--min-lw` | 最细路网线宽（pt），默认 `poster` 0.22、`block` 0.14；大幅面打印可提到 0.34 |
 | `--source` | 数据源 `pmtiles`（默认）/ `versatiles` / `openfreemap` |
 | `--zoom` | 强制缩放级别（默认自动，≤15） |
 | `--out` / `--outdir` | 输出路径 / 目录（默认 `posters/`） |
@@ -143,8 +144,31 @@ python3 poster.py --city 巴塞罗那 --theme mp_humble --style block --radius 2
 
 ```bash
 python3 poster.py --city 北京 --theme blocks --style block \
-  --dist 50000 --zoom 15 --bleed off --text-ratio 0.16
+  --dist 50000 --zoom 15
 ```
+
+`--style block` 默认已经是壁纸向的画法：细路网（`--road-boost 0.6 --min-lw 0.14`）
++ 满幅地图、底部透明渐变压字（`--bleed on`）。街区色块是主体，路网只做分隔。
+想要更粗的路网或独立纯色文字区，显式传 `--road-boost 1.0 --min-lw 0.22 --bleed off`。
+
+### 手机壁纸
+
+`phone` 是通用 9:16；真机建议用 `phone19`（1179×2556）或 `phone20`（1440×3200），
+否则系统按屏幕铺满时会裁掉左右约一成。手机上图标和 Dock 会压住画面底部，
+底部文字默认位置太靠下，用 `--text-lift` 上移；想要最干净的桌面壁纸直接 `--no-text`：
+
+```bash
+# 文字上移，城市名避开 Dock（锁屏观感最好）
+python3 poster.py --city 北京 --theme blk_moyun --style block \
+  --size phone19 --dist 24000 --text-lift 0.09
+
+# 纯净版：不要文字，地图铺满整屏
+python3 poster.py --city 北京 --theme blk_moyun --style block \
+  --size phone19 --dist 24000 --no-text
+```
+
+`--dist 24000` 是手机 19.5:9 的取景基准（长边 24 km），大致等于原 `phone`
+竖版 `--dist 18000` 的细节密度；换更窄/更宽的比例时按高度比例换算即可。
 
 渲染时先把道路栅格化成墙，把地图切成封闭街区，再按 `street_fill_grid_m`
 网格给每个街区取色（同一网格内的街区共享颜色），每个路网围合的街区整块
@@ -173,7 +197,7 @@ python3 poster.py --city 北京 --theme blocks --style block \
 
 ```bash
 python3 poster.py --city 北京 --theme blk_qinglv --style block \
-  --dist 34000 --zoom 15 --bleed off --text-ratio 0.16
+  --dist 34000 --zoom 15
 ```
 
 主题字段、加新主题的方法见 [references/themes.md](references/themes.md)。
@@ -304,7 +328,8 @@ python3 scripts/make_series_readmes.py "$MANIFEST"
 - **城市定位偏了**（拍到郊区）：内置库里省会/直辖市是人工校准的城区中心，
   其余地级市用行政区质心，可能偏。用 `--center 经度,纬度` 精确指定。
 - **画面太空/太密**：调 `--radius`，不是调线宽。
-- **路网太粗**：`--road-boost 0.8`；太细则 `1.2`。
+- **路网太粗**：`--road-boost 0.8`；太细则 `1.2`。`block` 街区画法默认已是
+  0.6，觉得还粗可降到 `0.5`，但环路和主干路在小屏上会偏弱。
 - **中文字变方框**：设 `MAP_POSTER_FONT=/path/to/font.ttf`。
 
 ## 产物

@@ -74,6 +74,8 @@ def build_parser():
     p.add_argument("--no-text", action="store_true", help="只要地图，不要文字版式")
     p.add_argument("--text-ratio", type=float, default=0.14,
                    help="底部文字区占比，默认 0.14；0 表示满幅")
+    p.add_argument("--text-lift", type=float, default=0.0,
+                   help="文字块整体上移的页面高度比例（0–0.3），手机壁纸用来避开底部 Dock")
     p.add_argument("--fade", choices=["on", "off"], default="on", help="上下渐变淡出")
     p.add_argument("--bleed", choices=["on", "off"], default="on",
                    help="地图满幅铺到纸边，文字压在透明渐变上（默认 on）；"
@@ -91,9 +93,11 @@ def build_parser():
     p.add_argument("--accent", help="覆盖强调色")
     p.add_argument("--road", help="统一覆盖所有道路颜色")
     p.add_argument("--water", help="覆盖水面颜色")
-    p.add_argument("--road-boost", type=float, default=1.0, help="线宽系数，默认 1.0")
+    p.add_argument("--road-boost", type=float, default=None,
+                   help="线宽系数，默认 poster 1.0 / block 0.6（街区画法路网更细）")
     p.add_argument("--min-lw", type=float, default=None,
-                   help="最细路网线宽（pt），默认按主题取 0.22；大范围出图可提到 0.3 以上")
+                   help="最细路网线宽（pt），默认 poster 0.22 / block 0.14；"
+                        "大范围出图可提到 0.3 以上")
     p.add_argument("--text-scale", type=float, default=1.0, help="字号系数")
     p.add_argument("--workers", type=int, default=8, help="瓦片并发数，默认 8")
     p.add_argument("--out", "-o", help="输出文件路径")
@@ -219,16 +223,25 @@ def make_one(args, lng, lat, city, theme_name, out_path, layout_radius=None):
     buildings = None if args.buildings == "auto" else args.buildings == "on"
     if buildings is None and theme.get("buildings") is not None:
         buildings = bool(theme.get("buildings"))
-    min_lw = args.min_lw if args.min_lw is not None else theme.get("min_lw", 0.22)
+    # 街区画法默认细线：路网只做街区分隔，不该抢色块。显式传参仍然优先。
+    if args.road_boost is not None:
+        road_boost = args.road_boost
+    else:
+        road_boost = 0.6 if args.style == "block" else 1.0
+    if args.min_lw is not None:
+        min_lw = args.min_lw
+    else:
+        min_lw = theme.get("min_lw", 0.14 if args.style == "block" else 0.22)
 
     layout = draw.Layout(
         fig_w=fig_w, fig_h=fig_h, dpi=args.dpi, radius=radius,
         style=args.style, shape=args.shape, text_ratio=text_ratio,
         fade=(args.fade == "on"), labels=(args.labels == "on"),
         buildings=buildings,
-        road_boost=args.road_boost, text_scale=args.text_scale,
+        road_boost=road_boost, text_scale=args.text_scale,
         min_lw=min_lw,
         attribution=not args.no_text, bleed=bleed,
+        text_lift=args.text_lift,
     )
 
     zoom = pick_zoom(radius, layout.aspect, args.source, args.zoom)

@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# 本地虚拟环境
+.venv/
+venv/
+
+# 技能运行时产物
+skills/*/assets/cache/
+skills/admin-division-map/assets/data/**/*.geojson
+skills/admin-division-map/assets/data/world/admin1.pbf
+skills/*/out/
+_work_countries/
+_work_continents/
+国家/
+大洲/
+
+# terrain-relief-map 付费源码：本地保留一份，不随公开仓库分发。
+# 公开仓库只保留购买指引 skills/terrain-relief-map/SKILL.md。
+skills/terrain-relief-map/SKILL.full.md
+skills/terrain-relief-map/assets/
+skills/terrain-relief-map/references/
+skills/terrain-relief-map/scripts/
+skills/terrain-relief-map/requirements.txt
+
+# 编辑器
+.idea/
+.vscode/

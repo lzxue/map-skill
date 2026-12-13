@@ -58,7 +58,7 @@ class Layout:
                  style="poster", shape="rect", text_ratio=0.14,
                  fade=True, labels=True, buildings=None, min_lw=0.22,
                  road_boost=1.0, text_scale=1.0, attribution=True,
-                 bleed=False):
+                 bleed=False, text_lift=0.0):
         self.fig_w = fig_w
         self.fig_h = fig_h
         self.dpi = dpi
@@ -74,6 +74,8 @@ class Layout:
         self.text_scale = text_scale
         self.attribution = attribution
         self.bleed = bleed
+        # 文字块整体上移的页面高度比例：手机壁纸用来避开底部 Dock。
+        self.text_lift = text_lift
 
     # 地图区域（不含文字区）的英寸尺寸
     @property
@@ -716,7 +718,7 @@ def _draw_text(fig, theme, layout, title, subtitle, note, coords_text,
                scene, cn_font):
     if not layout.text_ratio:
         return
-    bottom = layout.text_ratio
+    bottom = layout.text_ratio + layout.text_lift
     x_center = 0.5
     text_color = theme["text"]
     dim = theme["text_dim"]
@@ -753,7 +755,7 @@ def _draw_text(fig, theme, layout, title, subtitle, note, coords_text,
         put(bottom * 0.17, note, layout.fig_w * 0.72, dim, alpha=0.8)
 
     if layout.attribution:
-        fig.text(0.985, 0.012,
+        fig.text(0.985, 0.012 + layout.text_lift * 0.45,
                  "OpenStreetMap contributors · %s" % (scene.source or "OSM"),
                  ha="right", va="bottom",
                  fontproperties=fonts.props(layout.fig_w * 0.5), color=dim,
@@ -769,6 +771,9 @@ SIZES = {
     "a2p": (16.54, 23.39),
     "square": (8.0, 8.0),
     "phone": (3.6, 6.4),
+    # 真机比例：300DPI 下分别输出 1179×2556（iPhone 19.5:9）与 1440×3200（Android 20:9）
+    "phone19": (3.93, 8.52),
+    "phone20": (4.8, 10.6667),
     "4k": (12.8, 7.2),
     "hd": (6.4, 3.6),
     "ig": (3.6, 3.6),
