@@ -1,0 +1,33 @@
+.gitignore
+  s_14ca01c8b89d76::t_8d35407c77d52f 19-26
+  s_14ca01c8b89d76::t_cdb72b2217f0ba 16-18
+  s_14ca01c8b89d76::t_f26b48b0e986e5 27-29
+skills/map-poster/scripts/draw.py
+  s_a7cac55bbdebc0::t_520e35b7543b58 61,77-78,721,758,774-776
+skills/map-poster/scripts/poster.py
+  s_a7cac55bbdebc0::t_b15477bc3bff1d 77-78,96-97,99-100,226-234,241,244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d5206b0262aa60aa3935ff3c9109257b993ea061",
+  "prompts": {},
+  "sessions": {
+    "s_14ca01c8b89d76": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "59ad5c94-15c4-4f50-a962-6beac17c8aaf",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "象数 <zhengxue.lzx@antgroup.com>"
+    },
+    "s_a7cac55bbdebc0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2651a-278f-71d0-b034-229f2a0f37fe",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "lzxue <120635640@qq.com>"
+    }
+  }
+}
